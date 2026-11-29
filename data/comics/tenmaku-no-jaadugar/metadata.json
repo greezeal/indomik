@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 9.34,
-  "scraped_at": "2026-11-19T08:42:15.144793",
+  "scraped_at": "2026-11-29T17:01:21.718395",
   "alternative_titles": "天幕のジャードゥーガル, A Witch's Life in Mongol, فَقِيْهَةُ ٱلْمَغُوْلِ, मङ्गोलमा बोक्सीको जीवन, Eine Hexe in der Mongolei, Jaadugar (French), Jaadugar, la légende de Fatima, Jaadugar: A Witch in Mongolia, Tenmaku no Jadougal, Tenmaku no Jádúgar, Uma Bruxa na Mongólia, Wiedźma z Jurty (Polish), حياة ساحرة في منغوليا, तंबू में जादूगर, तम्बुमा जादुगर, จาดูการ์ แม่มดแห่งมองโกล, 천막의 자두가르, Tenmaku no Jaadugar",
   "status": "Berjalan",
   "author": "Tomato Soup",
@@ -22,40 +22,46 @@
   "synopsis": "Manga                    Tenmaku no Jaadugar yang dibuat oleh komikus bernama\n                    Tomato Soup ini bercerita tentang\n                    Pada abad ke-13, Fatima, tawanan Kekaisaran Mongol, kerajaan yang paling kuat di bumi, ditawan dan ditugaskan untuk melayani di istana kekaisaran. Dengan pengetahuan dari Iran, para ahli terkemuka di bidang kedokteran dan ilmu pengetahuan, Fatima mencari sebuah dunia di mana dia dapat menampilkan bakatnya. Dia bertemu Töregene, istri keenam dari kaisar kedua, Onigedei, yang memiliki perasaan campur aduk tentang Kekaisaran Mongol...",
   "chapters": [
     {
+      "chapter": "19",
+      "title": "Komik Tenmaku no Jaadugar Chapter 19",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE5Lw==",
+      "date": "1 jam yang lalu"
+    },
+    {
       "chapter": "18",
       "title": "Komik Tenmaku no Jaadugar Chapter 18",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE4Lw==",
-      "date": "2 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "17",
       "title": "Komik Tenmaku no Jaadugar Chapter 17",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE3Lw==",
-      "date": "2 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "16",
       "title": "Komik Tenmaku no Jaadugar Chapter 16",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE2Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "15",
       "title": "Komik Tenmaku no Jaadugar Chapter 15",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE1Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "14",
       "title": "Komik Tenmaku no Jaadugar Chapter 14",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTE0Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "13",
       "title": "Komik Tenmaku no Jaadugar Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTEzLw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "12",
@@ -79,7 +85,7 @@
       "chapter": "9",
       "title": "Komik Tenmaku no Jaadugar Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTkv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "8",
@@ -97,13 +103,13 @@
       "chapter": "6",
       "title": "Komik Tenmaku no Jaadugar Chapter 6",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTYv",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik Tenmaku no Jaadugar Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGVubWFrdS1uby1qYWFkdWdhci1jaGFwdGVyLTUv",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "4",
@@ -130,5 +136,5 @@
       "date": "4 bulan yang lalu"
     }
   ],
-  "total_chapters": 18
+  "total_chapters": 19
 }

@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-24T04:56:18.261307",
+  "scraped_at": "2026-11-29T16:56:22.985745",
   "alternative_titles": "Daetayongsa, Stand-in Hero, The Hero\\'s Stand-In, The Substitute Hero, 대타용사",
   "status": "Berjalan",
   "author": "Bat (밭)",
@@ -20,22 +20,28 @@
   "synopsis": "Manhwa                    Stand-in Hero yang dibuat oleh komikus bernama\n                    Bat (밭) ini bercerita tentang\n                    Untuk menghindari ancaman Raja Iblis yang semakin nyata, penduduk dunia lain mulai memanggil prajurit-prajurit kuat dari berbagai dunia. Sementara itu, seorang pekerja kantoran biasa bernama Song Lee-seok dipanggil secara tidak sengaja hanya karena ia memiliki nama yang sama dengan seniman bela diri terkuat Korea Selatan. Namun, penduduk dunia ini salah mengira dia sebagai pahlawan legendaris! Terjebak dalam petualangan yang dibangun di atas kebohongan, dapatkah pria biasa ini mempertahankan penyamarannya dan mengalahkan Raja Iblis sebelum identitas aslinya terungkap?",
   "chapters": [
     {
+      "chapter": "23",
+      "title": "Komik Stand-in Hero Chapter 23",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3RhbmQtaW4taGVyby1jaGFwdGVyLTIzLw==",
+      "date": "20 menit yang lalu"
+    },
+    {
       "chapter": "22",
       "title": "Komik Stand-in Hero Chapter 22",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3RhbmQtaW4taGVyby1jaGFwdGVyLTIyLw==",
-      "date": "18 jam yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "21",
       "title": "Komik Stand-in Hero Chapter 21",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3RhbmQtaW4taGVyby1jaGFwdGVyLTIxLw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "20",
       "title": "Komik Stand-in Hero Chapter 20",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3RhbmQtaW4taGVyby1jaGFwdGVyLTIwLw==",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "19",
@@ -146,5 +152,5 @@
       "date": "5 bulan yang lalu"
     }
   ],
-  "total_chapters": 21
+  "total_chapters": 22
 }
