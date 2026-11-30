@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.73,
-  "scraped_at": "2026-11-11T06:03:28.006377",
+  "scraped_at": "2026-11-30T15:54:25.842980",
   "alternative_titles": "Monster Onna Kanbu wa Osanaki Yuusha o Dekiai Suru, モンスター女幹部は幼き勇者を溺愛する, Monster Female Executives Dote On Young Heroes, Девушка-монстр-руководитель по уши влюбилась в юного героя, Monster Onna Kanbu wa Osanaki Yuusha wo Dekiai suru, Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru",
   "status": "Berjalan",
   "author": "Hachimine Yu",
@@ -28,10 +28,16 @@
   "synopsis": "Manga                    Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru yang dibuat oleh komikus bernama\n                    Hachimine Yu ini bercerita tentang\n                    Ketika seorang pahlawan muda muncul, Arachne diperintahkan untuk memburunya, dan digerakkan oleh sikap pahlawan dan jatuh cinta padanya. Sebaliknya, dia ingin menggunakan kekuatan pahlawan muda untuk menjadi setan terkuat...",
   "chapters": [
     {
+      "chapter": "26",
+      "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 26",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0yNi8=",
+      "date": "13 menit yang lalu"
+    },
+    {
       "chapter": "25",
       "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 25",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0yNS8=",
-      "date": "12 jam yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "24",
@@ -61,7 +67,7 @@
       "chapter": "20",
       "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 20",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0yMC8=",
-      "date": "6 bulan yang lalu"
+      "date": "7 bulan yang lalu"
     },
     {
       "chapter": "19",
@@ -79,19 +85,19 @@
       "chapter": "17",
       "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 17",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0xNy8=",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "16",
       "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 16",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0xNi8=",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "15",
       "title": "Komik Monster Onna Kanbu wa Osanaki Yuusha wo Dekiaisuru Chapter 15",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9uc3Rlci1vbm5hLWthbmJ1LXdhLW9zYW5ha2kteXV1c2hhLXdvLWRla2lhaXN1cnUtY2hhcHRlci0xNS8=",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "14",
@@ -178,5 +184,5 @@
       "date": "2 tahun yang lalu"
     }
   ],
-  "total_chapters": 25
+  "total_chapters": 26
 }

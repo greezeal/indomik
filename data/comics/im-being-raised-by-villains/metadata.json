@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-24T04:52:25.760980",
+  "scraped_at": "2026-11-30T15:54:58.682847",
   "alternative_titles": "I\\'m Being Raised by Villains, Raised by Villains, เมื่อฉันถูกเลี้ยงโดยเหล่าวายร้าย, 悪党たちに育てられてます！, 我被反派撫養中, 被恶棍们抚养中, 악당들에게 키워지는 중입니다",
   "status": "Berjalan",
   "author": "JAEUNHYANG, YULRI, Zigal",
@@ -20,40 +20,46 @@
   "synopsis": "Manhwa                    I’m Being Raised by Villains yang dibuat oleh komikus bernama\n                    JAEUNHYANG, YULRI, Zigal ini bercerita tentang\n                    Diabaikan oleh keluarganya, Cha Miso bermimpi menjalani kehidupan sebagai tokoh utama yang dicintai dalam novel favoritnya. Namun suatu hari, ia terbangun di dalam dunia novel tersebut—bukan sebagai tokoh utama, melainkan sebagai Eileen Etam, karakter pendukung yang tertindas dan akan segera diusir dari rumahnya! Demi menghindari penelantaran lebih lanjut, ia menyusun rencana untuk pergi sebelum hal itu terjadi. Akan tetapi, rencananya gagal saat Erno Etam—pewaris Keluarga Etam yang dikenal gila—mengklaim bahwa Eileen adalah putrinya; kini, Eileen pun terjebak di tengah konflik antara Keluarga Etam dan sederet tokoh antagonis.",
   "chapters": [
     {
+      "chapter": "167",
+      "title": "Komik I’m Being Raised by Villains Chapter 167",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTY3Lw==",
+      "date": "15 menit yang lalu"
+    },
+    {
       "chapter": "166",
       "title": "Komik I’m Being Raised by Villains Chapter 166",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTY2Lw==",
-      "date": "13 jam yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "165",
       "title": "Komik I’m Being Raised by Villains Chapter 165",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTY1Lw==",
-      "date": "5 hari yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "164",
       "title": "Komik I’m Being Raised by Villains Chapter 164",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTY0Lw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "163",
       "title": "Komik I’m Being Raised by Villains Chapter 163",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTYzLw==",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "162",
       "title": "Komik I’m Being Raised by Villains Chapter 162",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTYyLw==",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "161",
       "title": "Komik I’m Being Raised by Villains Chapter 161",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTYxLw==",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "160",
@@ -65,7 +71,7 @@
       "chapter": "159",
       "title": "Komik I’m Being Raised by Villains Chapter 159",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaW0tYmVpbmctcmFpc2VkLWJ5LXZpbGxhaW5zLWNoYXB0ZXItMTU5Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "158",
@@ -1016,5 +1022,5 @@
       "date": "2 bulan yang lalu"
     }
   ],
-  "total_chapters": 166
+  "total_chapters": 167
 }
