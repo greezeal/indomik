@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 6.19,
-  "scraped_at": "2026-11-16T08:37:13.200322",
+  "scraped_at": "2026-12-01T06:17:13.055105",
   "alternative_titles": "Ubau Mono Ubawareru Mono (2024), Bereave or Bereaved (OKIUMI Rei), To Deprive a Deprived Person (OKIUMI Rei), Ubau Mono Ubawareru Mono (OKIUMI Rei), 奪う者 奪われる者 (2024)",
   "status": "Berjalan",
   "author": "mino",
@@ -25,11 +25,17 @@
   "synopsis": "Manga                    Ubau Mono Ubawareru Mono (Reboot) yang dibuat oleh komikus bernama\n                    mino ini bercerita tentang\n                    Sebuah Reboot ajaib / Remake dari sebuah karya monumental legendaris yang telah menjadi topik panas di komunitas Novel Light!\n\nSeto Yuu, anak laki-laki yang telah dilecehkan sejak lahir dan akhirnya dibunuh oleh keluarganya sendiri untuk melunasi utang mereka teleportasi ke dunia lain. Mengabaikan segalanya dan semua orang karena kehidupan sebelumnya, ia memperoleh kemampuan 'Pencurian', dan dengan kekuatan baru ini, memulai jalan balas dendam terhadap mereka yang mencoba untuk menindas dia di dunia baru ini.",
   "chapters": [
     {
+      "chapter": "2",
+      "title": "Komik Ubau Mono Ubawareru Mono (Reboot) Chapter 2",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdWJhdS1tb25vLXViYXdhcmVydS1tb25vLXJlYm9vdC1jaGFwdGVyLTIv",
+      "date": "2 jam yang lalu"
+    },
+    {
       "chapter": "1",
       "title": "Komik Ubau Mono Ubawareru Mono (Reboot) Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdWJhdS1tb25vLXViYXdhcmVydS1tb25vLXJlYm9vdC1jaGFwdGVyLTEv",
-      "date": "33 menit yang lalu"
+      "date": "2 minggu yang lalu"
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 2
 }

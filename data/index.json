@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T15:59:36.843919",
-  "total_comics": 2730,
+  "last_updated": "2026-12-01T06:22:16.406212",
+  "total_comics": 2731,
   "comics": [
     {
       "slug": "134898-mercenary-enrollment",
@@ -2112,7 +2112,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 160
+      "total_chapters": 162
     },
     {
       "slug": "kurasu-no-daikirai-na-joshi-to-kekkon-suru-koto-ni-natta",
@@ -2744,7 +2744,7 @@
       "type": "Manhua",
       "status": "Berjalan",
       "rating": 7.87,
-      "total_chapters": 1258
+      "total_chapters": 1260
     },
     {
       "slug": "271122-the-heavenly-demon-cant-live-a-normal-life",
@@ -4984,7 +4984,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.18,
-      "total_chapters": 110
+      "total_chapters": 112
     },
     {
       "slug": "822659-black-corporation-joseon",
@@ -5864,7 +5864,7 @@
       "type": "Manhua",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 73
+      "total_chapters": 81
     },
     {
       "slug": "sowing-shadows-harvesting-eternity-im-a-farmer-who-raises-the-undead",
@@ -6504,7 +6504,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 6.49,
-      "total_chapters": 185
+      "total_chapters": 186
     },
     {
       "slug": "367309-the-necromancer-familys-young-heir",
@@ -11080,7 +11080,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 283
+      "total_chapters": 286
     },
     {
       "slug": "yuusha-party-wo-oida-sareta-kiyou-binbou-gaiden-ofu-no-selma-san-wa-bukiyou",
@@ -16712,7 +16712,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 163
+      "total_chapters": 165
     },
     {
       "slug": "582289-max-level-player",
@@ -17776,7 +17776,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 16
+      "total_chapters": 20
     },
     {
       "slug": "forget-that-night-your-majesty",
@@ -18232,7 +18232,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 31
+      "total_chapters": 34
     },
     {
       "slug": "i-married-the-impotent-duke-and-now-i-want-to-protect-his-child",
@@ -20184,7 +20184,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 21
+      "total_chapters": 24
     },
     {
       "slug": "temporarily-fostering-a-demon",
@@ -20792,7 +20792,7 @@
       "type": "Manga",
       "status": "Berjalan",
       "rating": 6.19,
-      "total_chapters": 1
+      "total_chapters": 2
     },
     {
       "slug": "the-golden-handed-baby-fixes-everything",
@@ -21192,7 +21192,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 6.36,
-      "total_chapters": 22
+      "total_chapters": 24
     },
     {
       "slug": "mahoutsukai-no-yoru",
@@ -21528,7 +21528,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 6.43,
-      "total_chapters": 0
+      "total_chapters": 22
     },
     {
       "slug": "damn-reincarnation-2",
@@ -21600,7 +21600,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 7.0,
-      "total_chapters": 6
+      "total_chapters": 7
     },
     {
       "slug": "tensei-bonjin-no-eiyuu-sakusei-kyoushitsu-mihanasareta-shoujotachi",
@@ -21688,7 +21688,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 6.3,
-      "total_chapters": 9
+      "total_chapters": 21
     },
     {
       "slug": "dont-act-like-were-strangers",
@@ -21841,6 +21841,14 @@
       "status": "Berjalan",
       "rating": 7.39,
       "total_chapters": 68
+    },
+    {
+      "slug": "275121-i-became-a-sales-prodigy",
+      "title": "I Became a Sales Prodigy",
+      "type": "Manhwa",
+      "status": "Berjalan",
+      "rating": 9.04,
+      "total_chapters": 125
     }
   ]
 }
