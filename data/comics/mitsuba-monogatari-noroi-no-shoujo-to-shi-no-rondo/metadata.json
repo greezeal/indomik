@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.98,
-  "scraped_at": "2026-11-28T11:02:17.118349",
+  "scraped_at": "2026-12-02T03:14:12.631612",
   "alternative_titles": "Mitsuba Monogatari, みつばものがたり 呪いの少女と死の輪舞《ロンド》, Mitsuba's Stories, Mitsuba's Stories - The Cursed Girl and the Rondo of Death, Mitsuba's Stories - The Cursed Girl and the Circle-Dance of Death, Mitsuba no Monogatari, Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo",
   "status": "Berjalan",
   "author": "Nanasawa Matari",
@@ -24,10 +24,16 @@
   "synopsis": "Manga                    Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo yang dibuat oleh komikus bernama\n                    Nanasawa Matari ini bercerita tentang\n                    Dunia ini berputar di sekitarku.\n\nSementara tidur di dunia gelap yang membosankan, Mitsuba terbangun dari tidur panjang dengan perasaan misterius yang kuat, gadis itu ditakdirkan untuk mati, tapi sihir yang mengalir ke dalam dirinya selama 10 tahun membawa kekuatan \"kutukan\" yang seharusnya tidak ada di dunia ini.\n\nIbu tirinya, takut akan kematian Mitsuba, mengambil sifat kebangsawanannya dan dia terdaftar di akademi militer. Namun, ini hanya awal penggunaan Mitsuba 's dari \"kutukan\" untuk mengejar jalan sendiri.\n\n\"Kutukan\" kuat yang ada pada seorang gadis kecil menyebabkan kisah unik kehancuran dunia lain!",
   "chapters": [
     {
+      "chapter": "12",
+      "title": "Komik Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo Chapter 12",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWl0c3ViYS1tb25vZ2F0YXJpLW5vcm9pLW5vLXNob3Vqby10by1zaGktbm8tcm9uZG8tY2hhcHRlci0xMi8=",
+      "date": "19 menit yang lalu"
+    },
+    {
       "chapter": "11",
       "title": "Komik Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWl0c3ViYS1tb25vZ2F0YXJpLW5vcm9pLW5vLXNob3Vqby10by1zaGktbm8tcm9uZG8tY2hhcHRlci0xMS8=",
-      "date": "4 menit yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "10",
@@ -39,7 +45,7 @@
       "chapter": "9",
       "title": "Komik Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWl0c3ViYS1tb25vZ2F0YXJpLW5vcm9pLW5vLXNob3Vqby10by1zaGktbm8tcm9uZG8tY2hhcHRlci05Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "8",
@@ -87,7 +93,7 @@
       "chapter": "2",
       "title": "Komik Mitsuba Monogatari: Noroi no Shoujo to Shi no Rondo Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWl0c3ViYS1tb25vZ2F0YXJpLW5vcm9pLW5vLXNob3Vqby10by1zaGktbm8tcm9uZG8tY2hhcHRlci0yLw==",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "1",
@@ -96,5 +102,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 12
+  "total_chapters": 13
 }

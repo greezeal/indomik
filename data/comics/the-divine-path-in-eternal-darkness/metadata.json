@@ -6,7 +6,7 @@
   "type": "Manhua",
   "is_colored": false,
   "rating": 7.8,
-  "scraped_at": "2026-11-27T11:34:12.517002",
+  "scraped_at": "2026-12-02T03:13:15.512873",
   "alternative_titles": "Sinister Immortal Path, 诡浊仙道, The Divine Path in Eternal Darkness",
   "status": "Berjalan",
   "author": "Thrush Animation",
@@ -23,34 +23,46 @@
   "synopsis": "Manhua                    The Divine Path in Eternal Darkness yang dibuat oleh komikus bernama\n                    Thrush Animation ini bercerita tentang\n                    Zhang Yuan naik ke keabadian, hanya untuk menemukan dirinya dalam dunia yang aneh. Makhluk angkasa yang mengerikan memerintah langit, sedangkan manusia di bawah ini hanya ternak. Alam semesta dipenuhi dengan bahaya [kelainan], dan budidaya yang bertahan hidup hampir manusia. Mungkinkah dunia ini punya masa depan? Zhang Yuan tidak peduli. Yang dia inginkan adalah naik lagi dan kembali ke alam abadi. Tapi... bisakah dia benar-benar kembali?",
   "chapters": [
     {
+      "chapter": "79",
+      "title": "Komik The Divine Path in Eternal Darkness Chapter 79",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03OS8=",
+      "date": "14 menit yang lalu"
+    },
+    {
+      "chapter": "78",
+      "title": "Komik The Divine Path in Eternal Darkness Chapter 78",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03OC8=",
+      "date": "2 hari yang lalu"
+    },
+    {
       "chapter": "77",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 77",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03Ny8=",
-      "date": "13 jam yang lalu"
+      "date": "5 hari yang lalu"
     },
     {
       "chapter": "76",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 76",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03Ni8=",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "75",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 75",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03NS8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "74",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 74",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03NC8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "73",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 73",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci03My8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "72",
@@ -212,7 +224,7 @@
       "chapter": "47",
       "title": "Komik The Divine Path in Eternal Darkness Chapter 47",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRpdmluZS1wYXRoLWluLWV0ZXJuYWwtZGFya25lc3MtY2hhcHRlci00Ny8=",
-      "date": "6 bulan yang lalu"
+      "date": "7 bulan yang lalu"
     },
     {
       "chapter": "46",
@@ -503,5 +515,5 @@
       "date": "2 tahun yang lalu"
     }
   ],
-  "total_chapters": 80
+  "total_chapters": 82
 }
