@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.69,
-  "scraped_at": "2026-11-09T10:30:43.962958",
+  "scraped_at": "2026-12-03T02:16:58.216979",
   "alternative_titles": "咲きそめコンプレックス, 피어나기 시작하는 콤플렉스, A Blooming Complex, Sakisome Complex",
   "status": "Berjalan",
   "author": "Nmi",
@@ -22,16 +22,22 @@
   "synopsis": "Manga                    Sakisome Complex yang dibuat oleh komikus bernama\n                    Nmi ini bercerita tentang\n                    Kohinata Ketertarikan Rico sangat rendah. Namun, dia tidak ingin mengakuinya, dan tahu tidak ada cara dia akan bisa mengakuinya, jadi dia menyimpannya untuk dirinya sendiri untuk waktu yang lama. Suatu hari, saat dia sedang belajar di rumah teman sekelasnya Tomoka, seorang gadis dengan tas sekolah muncul di depan mereka! Ternyata Tomoka punya adik perempuan yang masih SD. Rico merasa seperti waktu telah berhenti karena dia begitu lucu, tapi sepertinya adik memiliki beberapa permusuhan terhadap Rico...? Seorang gadis SMA yang memiliki dorongan pedofil untuk anak-anak dan seorang gadis yang ingin menjadi dewasa...",
   "chapters": [
     {
+      "chapter": "15",
+      "title": "Komik Sakisome Complex Chapter 15",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FraXNvbWUtY29tcGxleC1jaGFwdGVyLTE1Lw==",
+      "date": "2 jam yang lalu"
+    },
+    {
       "chapter": "14",
       "title": "Komik Sakisome Complex Chapter 14",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FraXNvbWUtY29tcGxleC1jaGFwdGVyLTE0Lw==",
-      "date": "2 jam yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "13",
       "title": "Komik Sakisome Complex Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FraXNvbWUtY29tcGxleC1jaGFwdGVyLTEzLw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "12",
@@ -106,5 +112,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 14
+  "total_chapters": 15
 }

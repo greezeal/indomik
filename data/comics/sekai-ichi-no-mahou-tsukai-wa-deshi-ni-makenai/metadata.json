@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 10.0,
-  "scraped_at": "2026-11-30T04:14:44.201618",
+  "scraped_at": "2026-12-03T02:13:25.308727",
   "alternative_titles": "世界一の魔法使いは弟子に負けないっ！, The World's Best Magician Won't Lose to Her Apprentice!",
   "status": "Berjalan",
   "author": "Shirao Kojo",
@@ -20,22 +20,34 @@
   "synopsis": "Manga                    Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! yang dibuat oleh komikus bernama\n                    Shirao Kojo ini bercerita tentang\n                    Di dunia di mana pesulap jarang ada. Arnyat hanya bisa menggunakan sihir tingkat awal, tapi di lingkungan, dia dikenal sebagai 'pesulap terhebat di dunia'. Quvel, yang bekerja di sana sebagai magang, adalah pria tampan dengan masa lalu yang rumit...?",
   "chapters": [
     {
+      "chapter": "11",
+      "title": "Komik Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! Chapter 11",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2VrYWktaWNoaS1uby1tYWhvdS10c3VrYWktd2EtZGVzaGktbmktbWFrZW5haS1jaGFwdGVyLTExLw==",
+      "date": "20 menit yang lalu"
+    },
+    {
+      "chapter": "10",
+      "title": "Komik Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! Chapter 10",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2VrYWktaWNoaS1uby1tYWhvdS10c3VrYWktd2EtZGVzaGktbmktbWFrZW5haS1jaGFwdGVyLTEwLw==",
+      "date": "20 menit yang lalu"
+    },
+    {
       "chapter": "9.5",
       "title": "Komik Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! Chapter 9.5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2VrYWktaWNoaS1uby1tYWhvdS10c3VrYWktd2EtZGVzaGktbmktbWFrZW5haS1jaGFwdGVyLTktNS8=",
-      "date": "21 menit yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "9",
       "title": "Komik Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2VrYWktaWNoaS1uby1tYWhvdS10c3VrYWktd2EtZGVzaGktbmktbWFrZW5haS1jaGFwdGVyLTkv",
-      "date": "22 menit yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Sekai Ichi no Mahou Tsukai wa Deshi ni Makenai! Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2VrYWktaWNoaS1uby1tYWhvdS10c3VrYWktd2EtZGVzaGktbmktbWFrZW5haS1jaGFwdGVyLTgv",
-      "date": "3 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "7",
@@ -80,5 +92,5 @@
       "date": "2 minggu yang lalu"
     }
   ],
-  "total_chapters": 10
+  "total_chapters": 12
 }

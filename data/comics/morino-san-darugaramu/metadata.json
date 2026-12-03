@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.79,
-  "scraped_at": "2026-11-19T08:40:46.292715",
+  "scraped_at": "2026-12-03T02:10:43.306759",
   "alternative_titles": "森野さんだるがらむ, Morino-san Just Won't Leave Me Be, Морино не даёт мне покоя, Morino-san Darugaramu",
   "status": "Berjalan",
   "author": "Barako",
@@ -23,71 +23,83 @@
   "synopsis": "Manga                    Morino-san Darugaramu yang dibuat oleh komikus bernama\n                    Barako ini bercerita tentang\n                    Morino- san adalah laid- kembali tentang segala sesuatu, tapi lesu seperti dia, dia hanya tidak akan meninggalkan aku.",
   "chapters": [
     {
+      "chapter": "13",
+      "title": "Komik Morino-san Darugaramu Chapter 13",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMTMv",
+      "date": "5 menit yang lalu"
+    },
+    {
+      "chapter": "12",
+      "title": "Komik Morino-san Darugaramu Chapter 12",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMTIv",
+      "date": "6 hari yang lalu"
+    },
+    {
       "chapter": "11",
       "title": "Komik Morino-san Darugaramu Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMTEv",
-      "date": "2 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "10",
       "title": "Komik Morino-san Darugaramu Chapter 10",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMTAv",
-      "date": "7 hari yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "9",
       "title": "Komik Morino-san Darugaramu Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItOS8=",
-      "date": "2 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Morino-san Darugaramu Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItOC8=",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Morino-san Darugaramu Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItNy8=",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "6",
       "title": "Komik Morino-san Darugaramu Chapter 6",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItNi8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik Morino-san Darugaramu Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItNS8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "4",
       "title": "Komik Morino-san Darugaramu Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItNC8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik Morino-san Darugaramu Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMy8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Morino-san Darugaramu Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMi8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Morino-san Darugaramu Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbW9yaW5vLXNhbi1kYXJ1Z2FyYW11LWNoYXB0ZXItMS8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 11
+  "total_chapters": 13
 }
