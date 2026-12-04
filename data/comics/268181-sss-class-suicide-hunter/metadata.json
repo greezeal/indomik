@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 8.31,
-  "scraped_at": "2026-11-27T11:34:19.416088",
+  "scraped_at": "2026-12-04T13:55:18.631275",
   "alternative_titles": "SSS급 자살헌터",
   "status": "Berjalan",
   "author": "Neida (네이다), Shin Noah (신노아)",
@@ -30,28 +30,34 @@
   "synopsis": "Manhwa                    SSS-Class Suicide Hunter yang dibuat oleh komikus bernama\n                    Neida (네이다), Shin Noah (신노아) ini bercerita tentang\n                    Saya ingin keterampilan S-Rank juga! Aku sangat menginginkannya, aku bisa mati untuk itu!\r\n\r\n[Kamu telah membangkitkan skill S-Rank.] [Tapi itu hanya bekerja saat kamu mati.]\r\n\r\nHAH!? APA PUNYA MENDAPATKAN SATU JIKA SAYA MATI !?",
   "chapters": [
     {
+      "chapter": "162",
+      "title": "Komik SSS-Class Suicide Hunter Chapter 162",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTYyLw==",
+      "date": "43 menit yang lalu"
+    },
+    {
       "chapter": "161",
       "title": "Komik SSS-Class Suicide Hunter Chapter 161",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTYxLw==",
-      "date": "13 jam yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "160",
       "title": "Komik SSS-Class Suicide Hunter Chapter 160",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTYwLw==",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "159",
       "title": "Komik SSS-Class Suicide Hunter Chapter 159",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTU5Lw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "158",
       "title": "Komik SSS-Class Suicide Hunter Chapter 158",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTU4Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "157",
@@ -63,7 +69,7 @@
       "chapter": "156",
       "title": "Komik SSS-Class Suicide Hunter Chapter 156",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTU2Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "155",
@@ -165,7 +171,7 @@
       "chapter": "139",
       "title": "Komik SSS-Class Suicide Hunter Chapter 139",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItMTM5Lw==",
-      "date": "1 tahun yang lalu"
+      "date": "2 tahun yang lalu"
     },
     {
       "chapter": "138",
@@ -501,19 +507,19 @@
       "chapter": "83",
       "title": "Komik SSS-Class Suicide Hunter Chapter 83",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItODMv",
-      "date": "3 tahun yang lalu"
+      "date": "4 tahun yang lalu"
     },
     {
       "chapter": "82",
       "title": "Komik SSS-Class Suicide Hunter Chapter 82",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItODIv",
-      "date": "3 tahun yang lalu"
+      "date": "4 tahun yang lalu"
     },
     {
       "chapter": "81",
       "title": "Komik SSS-Class Suicide Hunter Chapter 81",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItODEv",
-      "date": "3 tahun yang lalu"
+      "date": "4 tahun yang lalu"
     },
     {
       "chapter": "80",
@@ -549,7 +555,7 @@
       "chapter": "75",
       "title": "Komik SSS-Class Suicide Hunter Chapter 75",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3NzLWNsYXNzLXN1aWNpZGUtaHVudGVyLWNoYXB0ZXItNzUv",
-      "date": "4 tahun yang lalu"
+      "date": "5 tahun yang lalu"
     },
     {
       "chapter": "74",
@@ -1002,5 +1008,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 162
+  "total_chapters": 163
 }

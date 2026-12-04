@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.33,
-  "scraped_at": "2026-12-03T02:14:12.569449",
+  "scraped_at": "2026-12-04T13:55:49.645628",
   "alternative_titles": "Dr. A Doctor Who Sees a New Future, Dr. Shinseon Who Sees the Future, Dr. 신선한 : 미래를 보는 의사, หมออินเทิร์นผู้หยั่งรู้, 未来を診る医師",
   "status": "Berjalan",
   "author": "Jeonjakga & Yoon D, Jepigalu",
@@ -22,40 +22,52 @@
   "synopsis": "Manhwa                    Dr. Shin Seonhan: The Doctor Who Sees the Future yang dibuat oleh komikus bernama\n                    Jeonjakga & Yoon D, Jepigalu ini bercerita tentang",
   "chapters": [
     {
+      "chapter": "39",
+      "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 39",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM5Lw==",
+      "date": "44 menit yang lalu"
+    },
+    {
+      "chapter": "38",
+      "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 38",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM4Lw==",
+      "date": "20 jam yang lalu"
+    },
+    {
       "chapter": "37",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 37",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM3Lw==",
-      "date": "38 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "36",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 36",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM2Lw==",
-      "date": "39 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "35",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 35",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM1Lw==",
-      "date": "23 jam yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "34",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 34",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTM0Lw==",
-      "date": "4 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "30",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 30",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTMwLw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "29",
       "title": "Komik Dr. Shin Seonhan: The Doctor Who Sees the Future Chapter 29",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZHItc2hpbi1zZW9uaGFuLXRoZS1kb2N0b3Itd2hvLXNlZXMtdGhlLWZ1dHVyZS1jaGFwdGVyLTI5Lw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "28",
@@ -226,5 +238,5 @@
       "date": "3 minggu yang lalu"
     }
   ],
-  "total_chapters": 34
+  "total_chapters": 36
 }

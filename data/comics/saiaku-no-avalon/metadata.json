@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.69,
-  "scraped_at": "2026-12-02T03:07:47.580358",
+  "scraped_at": "2026-12-04T13:54:09.495458",
   "alternative_titles": "Wazawai no Avalon: Game Saijaku no Akuyaku Debu ni Ten'i Shita kedo, Ore dake \"Yasereba Tsuyokute New Game\" na Sekai datta no de, Saisoku Level Up & Hametsu Flag Kaihi de Kage no Eiyuu o Mezashimasu, 災悪のアヴァロン～ゲーム最弱の悪役デブに転移したけど、俺だけ“やせれば強くてニューゲーム”な世界だったので、最速レベルアップ＆破滅フラグ回避で影の英雄を目指します～, Finding Avalon: The Quest of a Chaosbringer, Avalon of Disaster, Finding Avalon: La Búsqueda de un Portador del Caos, 災悪のアヴァロン, Wazawai no Avalon, Saiaku No Avalon",
   "status": "Berjalan",
   "author": "Akito Narusawa",
@@ -30,22 +30,28 @@
   "synopsis": "Manga                    Saiaku No Avalon yang dibuat oleh komikus bernama\n                    Akito Narusawa ini bercerita tentang\n                    Karakter utama menyukai permainan MMORPG yang disebut Dungeon Explorer Chronicle (Dun-Ex). Selama satu hari tertentu, acara beta test diumumkan, dan ia berhasil mengalahkan itu. Dalam pertukaran untuk membersihkan acara, ia diberikan izin untuk mencoba beta test server. Memaksa untuk memilih avatar dan keterampilan yang berbeda karena sistem tidak mengijinkan sendiri, ia akhirnya menetap secara acak. Namun, ia dipindahkan ke tempat di mana, seperti yang diharapkan, ia menemukan lemak, penjahat karakter massa...!\n\nmanga telah di hiatus sejak publikasi Bab 90 pada 21 Oktober 2025, setelah adaptasi terjebak dengan sumber novel. Shueisha mengumumkan bahwa kekosongan akan berlanjut untuk saat ini sampai sumber bahan yang cukup tersedia.",
   "chapters": [
     {
+      "chapter": "61",
+      "title": "Komik Saiaku No Avalon Chapter 61",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FpYWt1LW5vLWF2YWxvbi1jaGFwdGVyLTYxLw==",
+      "date": "31 menit yang lalu"
+    },
+    {
       "chapter": "60",
       "title": "Komik Saiaku No Avalon Chapter 60",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FpYWt1LW5vLWF2YWxvbi1jaGFwdGVyLTYwLw==",
-      "date": "3 menit yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "59",
       "title": "Komik Saiaku No Avalon Chapter 59",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FpYWt1LW5vLWF2YWxvbi1jaGFwdGVyLTU5Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "58",
       "title": "Komik Saiaku No Avalon Chapter 58",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2FpYWt1LW5vLWF2YWxvbi1jaGFwdGVyLTU4Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "57",
@@ -396,5 +402,5 @@
       "date": "4 tahun yang lalu"
     }
   ],
-  "total_chapters": 61
+  "total_chapters": 62
 }
