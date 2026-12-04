@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-22T03:28:08.777111",
+  "scraped_at": "2026-12-04T03:18:47.041335",
   "alternative_titles": "High Wave Warning, Tsunami Advisory, Tsunami Warning, 해일주의보",
   "status": "Berjalan",
   "author": "That Thing",
@@ -19,40 +19,52 @@
   "synopsis": "Manhwa                    Tidal Warning yang dibuat oleh komikus bernama\n                    That Thing ini bercerita tentang\n                    Lee Danbi, seorang pengembang berpengalaman selama 3 tahun, memiliki motto hidup yang sederhana: jangan serakah akan dunia di luar jangkauannya dan puaslah dengan kenyataan.\r\n\r\nItulah mengapa ia mampu melepaskan cinta tak berbalas yang di luar kemampuannya, tetapi... \r\n\r\nSuatu pagi yang dimulai dengan ramalan buruk, pemimpin tim yang baru diangkat adalah... cinta pertamanya dari sekolah? Dan tsunami raksasa itu menghantam kehidupan sederhana Danbi!\r\n\r\n\"Aku tidak mengerti. Lee Danbi yang kukenal menyukaiku.\"\r\n\r\nDengan perasaan yang membingungkan dan asing itu, jantungnya mulai berdetak kencang lagi.",
   "chapters": [
     {
+      "chapter": "21",
+      "title": "Komik Tidal Warning Chapter 21",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTIxLw==",
+      "date": "21 menit yang lalu"
+    },
+    {
+      "chapter": "20",
+      "title": "Komik Tidal Warning Chapter 20",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTIwLw==",
+      "date": "1 minggu yang lalu"
+    },
+    {
       "chapter": "19",
       "title": "Komik Tidal Warning Chapter 19",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTE5Lw==",
-      "date": "24 menit yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "18",
       "title": "Komik Tidal Warning Chapter 18",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTE4Lw==",
-      "date": "3 hari yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "17",
       "title": "Komik Tidal Warning Chapter 17",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTE3Lw==",
-      "date": "3 hari yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "15",
       "title": "Komik Tidal Warning Chapter 15",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTE1Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "14",
       "title": "Komik Tidal Warning Chapter 14",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTE0Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "13",
       "title": "Komik Tidal Warning Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTEzLw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "12",
@@ -76,7 +88,7 @@
       "chapter": "9",
       "title": "Komik Tidal Warning Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGlkYWwtd2FybmluZy1jaGFwdGVyLTkv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "8",
@@ -127,5 +139,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 18
+  "total_chapters": 20
 }

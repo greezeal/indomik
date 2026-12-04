@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.37,
-  "scraped_at": "2026-11-30T04:13:58.794057",
+  "scraped_at": "2026-12-04T03:22:15.369280",
   "alternative_titles": "Monsters Come to the Country Coffee Shop, Spirits Are Visiting My Countryside Cafe!, Yokai Come to the Countryside Café, Youkai Come to the Countryside Dabang, 시골 다방에 요괴들이 와요, Supernatural Creatures Visit My Rural Coffee Shop",
   "status": "Berjalan",
   "author": "Kim Mang-Cho, Meng",
@@ -17,22 +17,28 @@
   "synopsis": "Manhwa                    Supernatural Creatures Visit My Rural Coffee Shop yang dibuat oleh komikus bernama\n                    Kim Mang-Cho, Meng ini bercerita tentang\n                    Jinseong mendapatkan kemampuan untuk melihat hantu setelah orang tuanya meninggal. Sementara hidup sebagai pekerja kantor biasa dan menyembunyikan fakta ini, ia memperoleh sebuah bangunan dengan sebuah kedai kopi ditinggalkan dan bertemu monster yang mengunjungi sebagai pelanggan. Saat ia menjadi lebih terjerat dengan monster, ia terjebak dalam peristiwa yang luar biasa dan menemukan rahasia 'mata ilahi' nya.",
   "chapters": [
     {
+      "chapter": "10",
+      "title": "Komik Supernatural Creatures Visit My Rural Coffee Shop Chapter 10",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VwZXJuYXR1cmFsLWNyZWF0dXJlcy12aXNpdC1teS1ydXJhbC1jb2ZmZWUtc2hvcC1jaGFwdGVyLTEwLw==",
+      "date": "34 menit yang lalu"
+    },
+    {
       "chapter": "9",
       "title": "Komik Supernatural Creatures Visit My Rural Coffee Shop Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VwZXJuYXR1cmFsLWNyZWF0dXJlcy12aXNpdC1teS1ydXJhbC1jb2ZmZWUtc2hvcC1jaGFwdGVyLTkv",
-      "date": "18 menit yang lalu"
+      "date": "4 hari yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Supernatural Creatures Visit My Rural Coffee Shop Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VwZXJuYXR1cmFsLWNyZWF0dXJlcy12aXNpdC1teS1ydXJhbC1jb2ZmZWUtc2hvcC1jaGFwdGVyLTgv",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Supernatural Creatures Visit My Rural Coffee Shop Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VwZXJuYXR1cmFsLWNyZWF0dXJlcy12aXNpdC1teS1ydXJhbC1jb2ZmZWUtc2hvcC1jaGFwdGVyLTcv",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "6",
@@ -71,5 +77,5 @@
       "date": "1 bulan yang lalu"
     }
   ],
-  "total_chapters": 9
+  "total_chapters": 10
 }

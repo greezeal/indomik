@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.06,
-  "scraped_at": "2026-11-29T07:54:37.949557",
+  "scraped_at": "2026-12-04T03:16:17.809127",
   "alternative_titles": "Don't Pretend It's Your First Time, Don't Act Like It's the First Time, Don't Pretend It's the First Time, 처음인척 하지마",
   "status": "Berjalan",
   "author": "Saturation",
@@ -19,23 +19,35 @@
   "synopsis": "Manhwa                    Don’t Act Like We’re Strangers yang dibuat oleh komikus bernama\n                    Saturation ini bercerita tentang\n                    Cinta pertamanya, yang menghilang dua tahun lalu, telah kembali. Namun tiba-tiba, orang ini berpura-pura dia tidak ingat dia? Selain itu, bahkan pria dia memukul it off dengan mulai kehilangan ketenangan nya pada penampilan mantan pacarnya... Cinta di kampus Bong Hanna!",
   "chapters": [
     {
+      "chapter": "5",
+      "title": "Komik Don’t Act Like We’re Strangers Chapter 5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy1jaGFwdGVyLTUv",
+      "date": "4 menit yang lalu"
+    },
+    {
+      "chapter": "4",
+      "title": "Komik Don’t Act Like We’re Strangers Chapter 4",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy1jaGFwdGVyLTQv",
+      "date": "2 hari yang lalu"
+    },
+    {
       "chapter": "3",
       "title": "Komik Don’t Act Like We’re Strangers Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy1jaGFwdGVyLTMv",
-      "date": "15 jam yang lalu"
+      "date": "5 hari yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Don’t Act Like We’re Strangers Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy1jaGFwdGVyLTIv",
-      "date": "15 jam yang lalu"
+      "date": "5 hari yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Don’t Act Like We’re Strangers Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZG9udC1hY3QtbGlrZS13ZXJlLXN0cmFuZ2Vycy1jaGFwdGVyLTEv",
-      "date": "16 jam yang lalu"
+      "date": "5 hari yang lalu"
     }
   ],
-  "total_chapters": 3
+  "total_chapters": 5
 }
