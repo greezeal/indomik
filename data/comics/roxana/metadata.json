@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 9.31,
-  "scraped_at": "2026-11-27T11:30:27.685676",
+  "scraped_at": "2026-12-04T21:46:39.247953",
   "alternative_titles": "Yeojuingongui Oppareul Jikineun Bangbeop, 여주인공의 오빠를 지키는 방법, Roxana: The Way to Protect the Female Lead's Older Brother, The Way to Protect the Female Lead's Older Brother, How to Protect the Heroine's Older Brother, Ana Karakterin Ağabeyini Korumanın Yolu, Cách để bảo vệ anh trai của Nữ chính, Cómo proteger al hermano mayor de la heroína, Как защитить старшего брата главной героини, راهی برای نجات برادر بزرگ‌ترِ شخصیت اولِ زن, ロクサナ〜悪女がヒロインの兄を守る方法〜, 保护女主角哥哥的方法, 如何保护女主的哥哥, 守护女主的哥哥, 保護女主角哥哥的方法, 如何保護女主的哥哥, 守護女主的哥哥, Como proteger o irmão mais velho da protagonista, How to Protect the Heroine's Brother, Phương Pháp Bảo Vệ Anh Trai Của Nữ Chính, Roxana: The Way to Keep the Heroine's Older Brother Safe, The Way to Keep an Older Brother of the Heroine Safe, Роксана: як захистити старшого брата головної героїні, ฉันขอปกป้องพี่ชายนางเอก, ヒロインの弟をどう守るか, 守護女主角哥哥的方法, 罗莎娜: 守护女主人公哥哥的方法, 록사나, 록사나: 여주인공의 오빠를 지키는 방법",
   "status": "Berjalan",
   "author": "Kin (킨), Baek Jiyeon (백지연)",
@@ -29,28 +29,34 @@
   "synopsis": "Manhwa                    Roxana yang dibuat oleh komikus bernama\n                    Kin (킨), Baek Jiyeon (백지연) ini bercerita tentang\n                    Aku tidak sengaja merasuki seseorang dalam novel harem terbalik 19+.  Masalahnya adalah aku menjadi Roxana Agriche, kakak dari sub-penjahat itu. Ayahku menculik saudara pemeran utama wanita itu. Sekarang, apakah satu-satunya hal yang tersisa untuk menemui akhir yang mengerikan dari pembalasan pemeran utama wanita? Tetapi bagaimana jika aku dapat menghindari perkembangan yang mengerikan itu?  “Aku juga tertarik dengan mainan ini.”  \"Aku akan melindungimu sampai kamu bisa keluar dari sini dengan selamat.\"",
   "chapters": [
     {
+      "chapter": "49",
+      "title": "Komik Roxana Chapter 49",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcm94YW5hLWNoYXB0ZXItNDkv",
+      "date": "17 menit yang lalu"
+    },
+    {
       "chapter": "48",
       "title": "Komik Roxana Chapter 48",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcm94YW5hLWNoYXB0ZXItNDgv",
-      "date": "3 menit yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "47",
       "title": "Komik Roxana Chapter 47",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcm94YW5hLWNoYXB0ZXItNDcv",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "46",
       "title": "Komik Roxana Chapter 46",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcm94YW5hLWNoYXB0ZXItNDYv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "45",
       "title": "Komik Roxana Chapter 45",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcm94YW5hLWNoYXB0ZXItNDUv",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "44",
@@ -317,5 +323,5 @@
       "date": "1 bulan yang lalu"
     }
   ],
-  "total_chapters": 48
+  "total_chapters": 49
 }

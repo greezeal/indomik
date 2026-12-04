@@ -6,7 +6,7 @@
   "type": "Manhua",
   "is_colored": true,
   "rating": 6.76,
-  "scraped_at": "2026-12-04T13:55:57.048119",
+  "scraped_at": "2026-12-04T21:49:14.223295",
   "alternative_titles": "It Starts With a Kingpin Account, 开局就有王者帐号",
   "status": "Berjalan",
   "author": "Renshan Animation",
@@ -26,10 +26,22 @@
   "synopsis": "Manhua                    King Account At The Start yang dibuat oleh komikus bernama\n                    Renshan Animation ini bercerita tentang\n                    Krisis mendadak membawa bumi langsung ke era OL, dan seluruh umat manusia direduksi menjadi telapak tangan kekuatan yang tidak diketahui. Setiap orang menjadi terompet kelas satu. Di era kejam yang lemah dan kuat, siswa sekolah menengah Ye Hao hanya bisa naik menjadi tiga. Level, ketika dia akan mati, secara tidak sengaja membuka sistem peningkatan akun raja, dapatkah Ye Hao menjadi raja terkuat?",
   "chapters": [
     {
+      "chapter": "468",
+      "title": "Komik King Account At The Start Chapter 468",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTQ2OC8=",
+      "date": "27 menit yang lalu"
+    },
+    {
+      "chapter": "467",
+      "title": "Komik King Account At The Start Chapter 467",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTQ2Ny8=",
+      "date": "28 menit yang lalu"
+    },
+    {
       "chapter": "466",
       "title": "Komik King Account At The Start Chapter 466",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTQ2Ni8=",
-      "date": "46 menit yang lalu"
+      "date": "10 jam yang lalu"
     },
     {
       "chapter": "465",
@@ -353,13 +365,13 @@
       "chapter": "402",
       "title": "Komik King Account At The Start Chapter 402",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTQwMi8=",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "401",
       "title": "Komik King Account At The Start Chapter 401",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTQwMS8=",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "400",
@@ -1991,7 +2003,7 @@
       "chapter": "129",
       "title": "Komik King Account At The Start Chapter 129",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2luZy1hY2NvdW50LWF0LXRoZS1zdGFydC1jaGFwdGVyLTEyOS8=",
-      "date": "4 tahun yang lalu"
+      "date": "5 tahun yang lalu"
     },
     {
       "chapter": "128",
@@ -2768,5 +2780,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 457
+  "total_chapters": 459
 }

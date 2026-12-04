@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.2,
-  "scraped_at": "2026-12-03T02:15:01.927491",
+  "scraped_at": "2026-12-04T21:48:45.785773",
   "alternative_titles": "Suna Mahou de Suna no Oukoku wo Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka wo Tatete Mita~, 砂魔法で砂の王国を作ろう～砂漠に追放されたから頑張って祖国以上の国家を建ててみた～, Let's Establish a Sand Kingdom with the Magic of Sand, Let's Create a Sand Kingdom with Sand Magic., Vamos criar um Reino de Areia com a Magia da Areia., Hãy cùng xây dựng một vương quốc bằng ma pháp điều khiển cát, Suna Mahou de Suna no Oukoku wo Tsukurou, 砂魔法で砂の王国を作ろう, Suna Mahou de Suna no Oukoku o Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka o Tatete Mita~",
   "status": "Berjalan",
   "author": "Sorachi Daidai",
@@ -29,10 +29,16 @@
   "synopsis": "Manga                    Suna Mahou de Suna no Oukoku o Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka o Tatete Mita~ yang dibuat oleh komikus bernama\n                    Sorachi Daidai ini bercerita tentang\n                    Diberhentikan sebagai baik-untuk - apa-apa yang hanya bisa memanipulasi pasir, Horus, kelima pangeran Kekaisaran Matif, dibuang. Dibuang di gurun terik, ia menggunakan sihir pasir untuk menciptakan benteng pasir kolosal. Apa yang tampak seperti gurun neraka menjadi surga pribadinya, dan ia memutuskan untuk membuat kehidupan untuk dirinya sendiri di sana. Namun, melalui konflik dengan binatang ajaib, ia mengumpulkan sahabat dari berbagai ras, akhirnya mendirikan kerajaan dengan dirinya sendiri sebagai penguasa.",
   "chapters": [
     {
+      "chapter": "21",
+      "title": "Komik Suna Mahou de Suna no Oukoku o Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka o Tatete Mita~ Chapter 21",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VuYS1tYWhvdS1kZS1zdW5hLW5vLW91a29rdS1vLXRzdWt1cm91LXNhYmFrdS1uaS10c3VpaG91LXNhcmV0YS1rYXJhLWdhbmJhdHRlLXNva29rdS1pam91LW5vLWtva2thLW8tdGF0ZXRlLW1pdGEtY2hhcHRlci0yMS8=",
+      "date": "26 menit yang lalu"
+    },
+    {
       "chapter": "20",
       "title": "Komik Suna Mahou de Suna no Oukoku o Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka o Tatete Mita~ Chapter 20",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VuYS1tYWhvdS1kZS1zdW5hLW5vLW91a29rdS1vLXRzdWt1cm91LXNhYmFrdS1uaS10c3VpaG91LXNhcmV0YS1rYXJhLWdhbmJhdHRlLXNva29rdS1pam91LW5vLWtva2thLW8tdGF0ZXRlLW1pdGEtY2hhcHRlci0yMC8=",
-      "date": "44 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "19",
@@ -74,7 +80,7 @@
       "chapter": "13",
       "title": "Komik Suna Mahou de Suna no Oukoku o Tsukurou ~Sabaku ni Tsuihou Sareta kara Ganbatte Sokoku Ijou no Kokka o Tatete Mita~ Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VuYS1tYWhvdS1kZS1zdW5hLW5vLW91a29rdS1vLXRzdWt1cm91LXNhYmFrdS1uaS10c3VpaG91LXNhcmV0YS1rYXJhLWdhbmJhdHRlLXNva29rdS1pam91LW5vLWtva2thLW8tdGF0ZXRlLW1pdGEtY2hhcHRlci0xMy8=",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "12",
@@ -149,5 +155,5 @@
       "date": "1 tahun yang lalu"
     }
   ],
-  "total_chapters": 20
+  "total_chapters": 21
 }
