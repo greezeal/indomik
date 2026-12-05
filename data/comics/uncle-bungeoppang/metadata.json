@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-12-05T12:05:56.997853",
+  "scraped_at": "2026-12-05T20:34:47.965492",
   "alternative_titles": "호붕빵 아저씨",
   "status": "Berjalan",
   "author": "Jeong Dawoon",
@@ -19,28 +19,40 @@
   "synopsis": "Manhwa                    Uncle Bungeoppang yang dibuat oleh komikus bernama\n                    Jeong Dawoon ini bercerita tentang\n                    Meng Hoseok, seekor harimau yang bermimpi untuk menjual kue-kue manis. Dia pernah menjadi anggota organisasi yang menakutkan, tapi dia telah membersihkan diri dari organisasi tersebut dan memulai bisnisnya sendiri… menjual roti taiyaki! Tapi kehidupan barunya tidak berjalan mulus… bisakah dia menyesuaikan diri dengan para tetangga dan memenuhi mimpinya untuk berjualan manisan di tengah prasangka buruk dan anggapan buruk? Kisah mengharukan tentang harimau yang besar tapi lembut, Hoseok, dan para tetangganya yang lucu!",
   "chapters": [
     {
+      "chapter": "64",
+      "title": "Komik Uncle Bungeoppang Chapter 64",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci02NC8=",
+      "date": "3 jam yang lalu"
+    },
+    {
+      "chapter": "63",
+      "title": "Komik Uncle Bungeoppang Chapter 63",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci02My8=",
+      "date": "3 jam yang lalu"
+    },
+    {
       "chapter": "60",
       "title": "Komik Uncle Bungeoppang Chapter 60",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci02MC8=",
-      "date": "32 menit yang lalu"
+      "date": "9 jam yang lalu"
     },
     {
       "chapter": "59",
       "title": "Komik Uncle Bungeoppang Chapter 59",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci01OS8=",
-      "date": "33 menit yang lalu"
+      "date": "9 jam yang lalu"
     },
     {
       "chapter": "55",
       "title": "Komik Uncle Bungeoppang Chapter 55",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci01NS8=",
-      "date": "33 menit yang lalu"
+      "date": "9 jam yang lalu"
     },
     {
       "chapter": "54.1",
       "title": "Komik Uncle Bungeoppang Chapter 54.1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdW5jbGUtYnVuZ2VvcHBhbmctY2hhcHRlci01NC0xLw==",
-      "date": "34 menit yang lalu"
+      "date": "9 jam yang lalu"
     },
     {
       "chapter": "54",
@@ -367,5 +379,5 @@
       "date": "2 tahun yang lalu"
     }
   ],
-  "total_chapters": 58
+  "total_chapters": 60
 }

@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.2,
-  "scraped_at": "2026-12-05T03:12:25.073264",
+  "scraped_at": "2026-12-05T20:28:06.584950",
   "alternative_titles": "桃源暗鬼, Tougen Anki: Legend of the Cursed Blood, Tougen Anki : La légende du sang maudit, Huyết Quỷ Hỗn Chiến, Legend of the Cursed Blood, Tougen Anki: Lanetli İblis Soyu, Tōgen Anki, สงครามเลือดอสูร, Tougen Anki",
   "status": "Berjalan",
   "author": "Urushibara Yura",
@@ -26,40 +26,46 @@
   "synopsis": "Manga                    Tougen Anki yang dibuat oleh komikus bernama\n                    Urushibara Yura ini bercerita tentang\n                    Ichinose Shiki, pewaris darah Oni telah menjalani seluruh masa kecilnya menyadari fakta ini. Namun, ketika orang yang tidak diketahui datang bergegas ke rumahnya dalam upaya untuk membunuhnya, ayah angkatnya akhirnya mengungkapkan kebenaran. Dalam dunia di mana Oni dan Momotarou tidak pernah bisa hidup berdampingan, bergabung dengan Ichinose dalam perjuangan untuk kekuasaan dan menyatukan dua ras!",
   "chapters": [
     {
+      "chapter": "255",
+      "title": "Komik Tougen Anki Chapter 255",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTUv",
+      "date": "6 menit yang lalu"
+    },
+    {
       "chapter": "254",
       "title": "Komik Tougen Anki Chapter 254",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTQv",
-      "date": "13 menit yang lalu"
+      "date": "1 hari yang lalu"
     },
     {
       "chapter": "253",
       "title": "Komik Tougen Anki Chapter 253",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTMv",
-      "date": "23 jam yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "252",
       "title": "Komik Tougen Anki Chapter 252",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTIv",
-      "date": "2 hari yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "251",
       "title": "Komik Tougen Anki Chapter 251",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTEv",
-      "date": "3 hari yang lalu"
+      "date": "4 hari yang lalu"
     },
     {
       "chapter": "250",
       "title": "Komik Tougen Anki Chapter 250",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNTAv",
-      "date": "5 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "249",
       "title": "Komik Tougen Anki Chapter 249",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNDkv",
-      "date": "5 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "248",
@@ -77,13 +83,13 @@
       "chapter": "246",
       "title": "Komik Tougen Anki Chapter 246",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNDYv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "245",
       "title": "Komik Tougen Anki Chapter 245",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdG91Z2VuLWFua2ktY2hhcHRlci0yNDUv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "244",
@@ -1574,5 +1580,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 258
+  "total_chapters": 259
 }

@@ -2,28 +2,41 @@
   "slug": "suima-chan-wa-nekashitsuketai",
   "title": "Suima-chan wa Nekashitsuketai",
   "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva29taWsvc3VpbWEtY2hhbi13YS1uZWthc2hpdHN1a2V0YWkv",
-  "cover_url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDcvS29taWstU3VpbWEtY2hhbi13YS1OZWthc2hpdHN1a2V0YWktMjM2eDI5My5qcGc=",
+  "cover_url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQzMTExMC9lOTdjMWNlNy01MjI2LTQzZWQtOTRkMC05YWU4M2FjZDMwYzMva29taWstc3VpbWEtY2hhbi13YS1uZWthc2hpdHN1a2V0YWktMjM2eDI5My5qcGc=",
   "type": "Manga",
   "is_colored": false,
-  "rating": 7.0,
-  "scraped_at": "2026-07-19T11:51:23.996047",
-  "alternative_titles": "睡魔酱想哄你入睡, Sleep Demon Torte wants to put you to sleep, 睡魔ちゃんは寝かしつけたい",
+  "rating": 9.25,
+  "scraped_at": "2026-12-05T20:28:38.259317",
+  "alternative_titles": "睡魔酱想哄你入睡, Sleep Demon-chan Wants to Put You to Sleep, 睡魔ちゃんは寝かしつけたい, Suima-chan wa Nekashitsuketai",
   "status": "Berjalan",
   "author": "Ito Se Neme",
   "illustrator": "Ito Se Neme",
+  "demographic": "Shounen",
   "genres": [
     "Comedy",
     "Fantasy",
     "Slice of Life"
   ],
-  "synopsis": "Manga                    Suima-chan wa Nekashitsuketai yang dibuat oleh komikus bernama\n                    Ito Se Neme ini bercerita tentang\n                    Sebagai seorang siswa SMA dan penulis novel ringan, Sakuasa Tomonaga begadang semalaman untuk memenuhi tenggat waktu naskahnya ketika, tiba-tiba, dia secara tidak sengaja memanggil \"Setan Tidur\" yang menyebut dirinya Nerno Somniafall...?\r\nSebuah komedi romantis yang nyaman tentang setan tidur yang membantu seorang siswa SMA yang kurang tidur untuk beristirahat!",
+  "synopsis": "Manga                    Suima-chan wa Nekashitsuketai yang dibuat oleh komikus bernama\n                    Ito Se Neme ini bercerita tentang\n                    Sebagai seorang anak SMA dan penulis novel ringan, Sakuasa Tomonaga telah menarik semua-nighter untuk memenuhi tenggat waktu naskahnya ketika, entah dari mana, dia sengaja memanggil \"Iblis Tidur\" yang menyebut dirinya Nerno Somniafall...?\nSebuah komedi romantis yang nyaman tentang iblis tidur yang membantu seorang anak SMA yang kurang istirahat!",
   "chapters": [
+    {
+      "chapter": "3",
+      "title": "Komik Suima-chan wa Nekashitsuketai Chapter 3",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VpbWEtY2hhbi13YS1uZWthc2hpdHN1a2V0YWktY2hhcHRlci0zLw==",
+      "date": "7 menit yang lalu"
+    },
+    {
+      "chapter": "2",
+      "title": "Komik Suima-chan wa Nekashitsuketai Chapter 2",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VpbWEtY2hhbi13YS1uZWthc2hpdHN1a2V0YWktY2hhcHRlci0yLw==",
+      "date": "3 bulan yang lalu"
+    },
     {
       "chapter": "1",
       "title": "Komik Suima-chan wa Nekashitsuketai Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc3VpbWEtY2hhbi13YS1uZWthc2hpdHN1a2V0YWktY2hhcHRlci0xLw==",
-      "date": "10 jam yang lalu"
+      "date": "5 bulan yang lalu"
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 3
 }

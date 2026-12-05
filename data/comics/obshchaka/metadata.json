@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.36,
-  "scraped_at": "2026-11-28T11:02:44.131135",
+  "scraped_at": "2026-12-05T20:32:34.283526",
   "alternative_titles": "Obshchak, Ovcharka, Общака, オフチャルカ－孤狼の牙－, 오브차카, Obshchaka",
   "status": "Berjalan",
   "author": "Sergeant",
@@ -18,34 +18,40 @@
   "synopsis": "Manhwa                    Obshchaka yang dibuat oleh komikus bernama\n                    Sergeant ini bercerita tentang\n                    Seorang bos mafia Rusia diserang. Sebuah pengkhianatan yang ditujukan pada kekuasaan menghancurkan organisasi. Boris Ovcharka memilih balas dendam atas darah temannya.",
   "chapters": [
     {
+      "chapter": "47",
+      "title": "Komik Obshchaka Chapter 47",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDcv",
+      "date": "3 jam yang lalu"
+    },
+    {
       "chapter": "46",
       "title": "Komik Obshchaka Chapter 46",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDYv",
-      "date": "4 menit yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "45",
       "title": "Komik Obshchaka Chapter 45",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDUv",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "44",
       "title": "Komik Obshchaka Chapter 44",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDQv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "43",
       "title": "Komik Obshchaka Chapter 43",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDMv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "42",
       "title": "Komik Obshchaka Chapter 42",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDIv",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "41",
@@ -57,7 +63,7 @@
       "chapter": "40",
       "title": "Komik Obshchaka Chapter 40",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItNDAv",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "39",
@@ -81,19 +87,19 @@
       "chapter": "36",
       "title": "Komik Obshchaka Chapter 36",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItMzYv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "35",
       "title": "Komik Obshchaka Chapter 35",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItMzUv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "34",
       "title": "Komik Obshchaka Chapter 34",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItMzQv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "33",
@@ -117,7 +123,7 @@
       "chapter": "30",
       "title": "Komik Obshchaka Chapter 30",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItMzAv",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "29",
@@ -243,13 +249,13 @@
       "chapter": "9",
       "title": "Komik Obshchaka Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItOS8=",
-      "date": "8 bulan yang lalu"
+      "date": "9 bulan yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Obshchaka Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb2JzaGNoYWthLWNoYXB0ZXItOC8=",
-      "date": "8 bulan yang lalu"
+      "date": "9 bulan yang lalu"
     },
     {
       "chapter": "7",
@@ -294,5 +300,5 @@
       "date": "10 bulan yang lalu"
     }
   ],
-  "total_chapters": 46
+  "total_chapters": 47
 }

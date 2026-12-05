@@ -6,7 +6,7 @@
   "type": "Manhua",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-30T04:15:10.841734",
+  "scraped_at": "2026-12-05T20:29:10.686431",
   "alternative_titles": "The Return of the Scorned Genius, Vengo del abismo, 深淵の主～蔑まれた天才の帰還～",
   "status": "Berjalan",
   "author": "Orange Perch",
@@ -19,28 +19,34 @@
   "synopsis": "Manhua                    The Return of the Scorned Genius yang dibuat oleh komikus bernama\n                    Orange Perch ini bercerita tentang\n                    Dylan Zhou dulunya adalah seorang jenius, hingga seekor monster magis merobek jantungnya saat ia berusia tiga belas tahun—mengunci bakatnya dan membuatnya tak bisa berjalan. Pada usia enam belas tahun, segel itu pun pecah, dan ia membangkitkan kelas peringkat Hitam: *Lord of the Abyss* (Penguasa Jurang). Kini, Dylan harus bertahan hidup dalam sistem peringkat yang kejam, di mana para penindas seperti Drake Fang menginjak-injak yang lemah dan tempat ujian kebangkitan menguji setiap siswa. Mampukah ia menguasai kekuatan jurang di dalam dirinya, menaiki tangga peringkat, dan mencapai Ranah Ilahi demi menemukan ayahnya?",
   "chapters": [
     {
+      "chapter": "34",
+      "title": "Komik The Return of the Scorned Genius Chapter 34",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0zNC8=",
+      "date": "8 menit yang lalu"
+    },
+    {
       "chapter": "33",
       "title": "Komik The Return of the Scorned Genius Chapter 33",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0zMy8=",
-      "date": "58 menit yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "32",
       "title": "Komik The Return of the Scorned Genius Chapter 32",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0zMi8=",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "31",
       "title": "Komik The Return of the Scorned Genius Chapter 31",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0zMS8=",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "30",
       "title": "Komik The Return of the Scorned Genius Chapter 30",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0zMC8=",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "29",
@@ -58,7 +64,7 @@
       "chapter": "27",
       "title": "Komik The Return of the Scorned Genius Chapter 27",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXJldHVybi1vZi10aGUtc2Nvcm5lZC1nZW5pdXMtY2hhcHRlci0yNy8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "26",
@@ -217,5 +223,5 @@
       "date": "2 bulan yang lalu"
     }
   ],
-  "total_chapters": 33
+  "total_chapters": 34
 }
