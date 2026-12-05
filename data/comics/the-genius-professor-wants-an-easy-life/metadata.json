@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-28T02:51:31.885502",
+  "scraped_at": "2026-12-05T12:04:51.420738",
   "alternative_titles": "꿀 빨고 싶은 천재 교수님",
   "status": "Berjalan",
   "author": "Pecan, Yoo In",
@@ -18,28 +18,34 @@
   "synopsis": "Manhwa                    The Genius Professor Wants an Easy Life yang dibuat oleh komikus bernama\n                    Pecan, Yoo In ini bercerita tentang\n                    Terlahir miskin, ia berhasil menjadi legenda dunia penjualan dan akhirnya mendambakan pensiun dini. Namun, saat terjebak dalam game milik klien, ia justru bereinkarnasi menjadi **Van Ecclesia**, bangsawan kaya raya yang dikenal sebagai sampah terbesar dalam game. Awalnya, hidup santai tanpa perlu bekerja terdengar sempurna... sampai berbagai kemampuan overpower mulai terbangun dan menghancurkan rencana pensiunnya!",
   "chapters": [
     {
+      "chapter": "30",
+      "title": "Komik The Genius Professor Wants an Easy Life Chapter 30",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMzAv",
+      "date": "11 menit yang lalu"
+    },
+    {
       "chapter": "29",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 29",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjkv",
-      "date": "22 menit yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "28",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 28",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjgv",
-      "date": "6 hari yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "27",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 27",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjcv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "26",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 26",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjYv",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "25",
@@ -51,7 +57,7 @@
       "chapter": "24",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 24",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjQv",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "23",
@@ -69,7 +75,7 @@
       "chapter": "21",
       "title": "Komik The Genius Professor Wants an Easy Life Chapter 21",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWdlbml1cy1wcm9mZXNzb3Itd2FudHMtYW4tZWFzeS1saWZlLWNoYXB0ZXItMjEv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "20",
@@ -192,5 +198,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 29
+  "total_chapters": 30
 }

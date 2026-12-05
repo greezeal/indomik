@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 9.18,
-  "scraped_at": "2026-12-04T03:17:21.124178",
+  "scraped_at": "2026-12-05T12:09:06.145436",
   "alternative_titles": "Isegye Camping euro Healing Life, Peaceful Camping Life in Another World, Acampando en otro Mundo: buscandole el sazon a la vida, 이세계 캠핑으로 힐링 라이프, ตั้งแคมป์ฮีลใจในต่างโลก, 異世界キャンプでのんびりライフ, 異世界露營療癒生活, Healing Life Through Camping In Another World",
   "status": "Berjalan",
   "author": "GEUMUIHAENG (금의행), Irinbun (일인분)",
@@ -26,10 +26,22 @@
   "synopsis": "Manhwa                    Healing Life Through Camping In Another World yang dibuat oleh komikus bernama\n                    GEUMUIHAENG (금의행), Irinbun (일인분) ini bercerita tentang\n                    Koki Star Ganghyeon Lee, yang telah kehilangan rasa rasa, kembali ke pedesaan yang damai untuk melarikan diri dari mata publik. Di panti asuhan kakeknya, dia tersandung portal ke dunia lain. Mengambil keuntungan dari pelariannya, ia memutuskan untuk menikmati hidup santai berkemah di dunia baru ini. Namun, penduduk dunia ini terus menunjukkan minatnya. Akankah Ganghyeon bisa hidup damai?",
   "chapters": [
     {
+      "chapter": "122",
+      "title": "Komik Healing Life Through Camping In Another World Chapter 122",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItMTIyLw==",
+      "date": "42 menit yang lalu"
+    },
+    {
+      "chapter": "121",
+      "title": "Komik Healing Life Through Camping In Another World Chapter 121",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItMTIxLw==",
+      "date": "18 jam yang lalu"
+    },
+    {
       "chapter": "120",
       "title": "Komik Healing Life Through Camping In Another World Chapter 120",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItMTIwLw==",
-      "date": "9 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "119",
@@ -239,19 +251,19 @@
       "chapter": "85",
       "title": "Komik Healing Life Through Camping In Another World Chapter 85",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItODUv",
-      "date": "12 bulan yang lalu"
+      "date": "1 tahun yang lalu"
     },
     {
       "chapter": "84",
       "title": "Komik Healing Life Through Camping In Another World Chapter 84",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItODQv",
-      "date": "12 bulan yang lalu"
+      "date": "1 tahun yang lalu"
     },
     {
       "chapter": "83",
       "title": "Komik Healing Life Through Camping In Another World Chapter 83",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItODMv",
-      "date": "12 bulan yang lalu"
+      "date": "1 tahun yang lalu"
     },
     {
       "chapter": "82",
@@ -665,7 +677,7 @@
       "chapter": "14",
       "title": "Komik Healing Life Through Camping In Another World Chapter 14",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGVhbGluZy1saWZlLXRocm91Z2gtY2FtcGluZy1pbi1hbm90aGVyLXdvcmxkLWNoYXB0ZXItMTQv",
-      "date": "2 tahun yang lalu"
+      "date": "3 tahun yang lalu"
     },
     {
       "chapter": "13",
@@ -746,5 +758,5 @@
       "date": "3 tahun yang lalu"
     }
   ],
-  "total_chapters": 120
+  "total_chapters": 122
 }

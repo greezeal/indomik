@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 8.08,
-  "scraped_at": "2026-12-04T13:50:12.100138",
+  "scraped_at": "2026-12-05T12:05:14.859159",
   "alternative_titles": "Rise of the Fallen Kingdom's Third Prince, 멸망한 왕국의 3왕자가 회귀했다, myeolmanghan wang-gug-ui 3wangjaga hoegwihaessda, Возвращение третьего принца падшего королевства, დაცემული სამეფოს მესამე პრინცის დაბრუნება, The Three Princes of the Fallen Kingdom Have Returned, 回帰した亡国の第３王子, 灭亡国家的三皇子重生归来, Regression of the Third Prince, The Third Prince Of The Fallen Kingdom has Regressed",
   "status": "Berjalan",
   "author": "Lee Jung-Min (이정민)",
@@ -24,22 +24,28 @@
   "synopsis": "Manhwa                    The Third Prince Of The Fallen Kingdom has Regressed yang dibuat oleh komikus bernama\n                    Lee Jung-Min (이정민) ini bercerita tentang\n                    Pangeran ketiga dari Briall Kingdom, Yuri, melarikan diri sendirian dan menyelamatkan nyawanya pada saat terakhir ketika kerajaan akan runtuh. Berkeliaran dengan penyesalan dan rasa bersalah, dia akhirnya bertemu dengan kematian.\n\nTapi ketika ia membuka matanya lagi, ia melihat wajah ayahnya akrab...?\n\nSatu penyesalan saja sudah cukup. Yuri akan menyelamatkan kerajaan dari kehancuran!",
   "chapters": [
     {
+      "chapter": "84",
+      "title": "Komik The Third Prince Of The Fallen Kingdom has Regressed Chapter 84",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXRoaXJkLXByaW5jZS1vZi10aGUtZmFsbGVuLWtpbmdkb20taGFzLXJlZ3Jlc3NlZC1jaGFwdGVyLTg0Lw==",
+      "date": "14 menit yang lalu"
+    },
+    {
       "chapter": "83",
       "title": "Komik The Third Prince Of The Fallen Kingdom has Regressed Chapter 83",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXRoaXJkLXByaW5jZS1vZi10aGUtZmFsbGVuLWtpbmdkb20taGFzLXJlZ3Jlc3NlZC1jaGFwdGVyLTgzLw==",
-      "date": "7 menit yang lalu"
+      "date": "1 hari yang lalu"
     },
     {
       "chapter": "82",
       "title": "Komik The Third Prince Of The Fallen Kingdom has Regressed Chapter 82",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXRoaXJkLXByaW5jZS1vZi10aGUtZmFsbGVuLWtpbmdkb20taGFzLXJlZ3Jlc3NlZC1jaGFwdGVyLTgyLw==",
-      "date": "7 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "81",
       "title": "Komik The Third Prince Of The Fallen Kingdom has Regressed Chapter 81",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXRoaXJkLXByaW5jZS1vZi10aGUtZmFsbGVuLWtpbmdkb20taGFzLXJlZ3Jlc3NlZC1jaGFwdGVyLTgxLw==",
-      "date": "7 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "80",
@@ -99,7 +105,7 @@
       "chapter": "71",
       "title": "Komik The Third Prince Of The Fallen Kingdom has Regressed Chapter 71",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXRoaXJkLXByaW5jZS1vZi10aGUtZmFsbGVuLWtpbmdkb20taGFzLXJlZ3Jlc3NlZC1jaGFwdGVyLTcxLw==",
-      "date": "6 bulan yang lalu"
+      "date": "7 bulan yang lalu"
     },
     {
       "chapter": "70",
@@ -522,5 +528,5 @@
       "date": "1 tahun yang lalu"
     }
   ],
-  "total_chapters": 83
+  "total_chapters": 84
 }
