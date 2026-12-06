@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.47,
-  "scraped_at": "2026-11-20T06:59:54.939101",
+  "scraped_at": "2026-12-06T10:16:57.834844",
   "alternative_titles": "娘が彼女を連れてきた話, Musume ga Kanojo o Tsuretekita Hanashi, My Lovely Daughter and Her Girlfriend are Such a Cute Couple",
   "status": "Berjalan",
   "author": "Kurisaki King",
@@ -23,29 +23,35 @@
   "synopsis": "Manga                    Musume ga Kanojo wo Tsuretekita Hanashi yang dibuat oleh komikus bernama\n                    Kurisaki King ini bercerita tentang\n                    Akari, yang dibesarkan oleh ayahnya, menemukan kekasih pertamanya.\nAyahnya, mengoceh menyatakan ia tidak akan memberikan putrinya untuk setiap pria yang tidak serius.\nTapi tidak ada pacar, hanya pacarnya, Sana, gyaru mencolok...!?\n\nLucu! Precious! Aku kapal mereka!\nDan dengan demikian dimulai komedi tentang seorang ayah pengiriman pasangan gadis SMA!",
   "chapters": [
     {
+      "chapter": "5",
+      "title": "Komik Musume ga Kanojo wo Tsuretekita Hanashi Chapter 5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXVzdW1lLWdhLWthbm9qby13by10c3VyZXRla2l0YS1oYW5hc2hpLWNoYXB0ZXItNS8=",
+      "date": "20 menit yang lalu"
+    },
+    {
       "chapter": "4",
       "title": "Komik Musume ga Kanojo wo Tsuretekita Hanashi Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXVzdW1lLWdhLWthbm9qby13by10c3VyZXRla2l0YS1oYW5hc2hpLWNoYXB0ZXItNC8=",
-      "date": "44 menit yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik Musume ga Kanojo wo Tsuretekita Hanashi Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXVzdW1lLWdhLWthbm9qby13by10c3VyZXRla2l0YS1oYW5hc2hpLWNoYXB0ZXItMy8=",
-      "date": "44 menit yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Musume ga Kanojo wo Tsuretekita Hanashi Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXVzdW1lLWdhLWthbm9qby13by10c3VyZXRla2l0YS1oYW5hc2hpLWNoYXB0ZXItMi8=",
-      "date": "45 menit yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Musume ga Kanojo wo Tsuretekita Hanashi Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXVzdW1lLWdhLWthbm9qby13by10c3VyZXRla2l0YS1oYW5hc2hpLWNoYXB0ZXItMS8=",
-      "date": "46 menit yang lalu"
+      "date": "2 minggu yang lalu"
     }
   ],
-  "total_chapters": 4
+  "total_chapters": 5
 }

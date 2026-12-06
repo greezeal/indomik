@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.0,
-  "scraped_at": "2026-11-19T23:59:11.665185",
+  "scraped_at": "2026-12-06T10:14:34.873163",
   "alternative_titles": "君と桜の花束を, Kimi to Sakura no Hanataba wo",
   "status": "Berjalan",
   "author": "saku",
@@ -18,22 +18,28 @@
   "synopsis": "Manga                    Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki yang dibuat oleh komikus bernama\n                    saku ini bercerita tentang\n                    Klien untuk pekerjaan bimbingan belajar dengan bayaran sangat tinggi ini—menawarkan 10.000 yen per jam—tak lain adalah mantan idola super populer Yukina Hoshi!? Tokoh utama, Reo, yang telah diterima di universitas paling bergengsi di Jepang, Universitas Teito, ditugaskan untuk membantunya masuk sekolah kedokteran... tetapi kemampuan akademiknya sangat jauh di bawah kemampuan siswa sekolah menengah pertama!! Terlebih lagi, tampaknya sensasi penyanyi yang saat ini sedang menggemparkan media sosial juga memiliki masa lalu dengan Reo...",
   "chapters": [
     {
+      "chapter": "13",
+      "title": "Komik Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki Chapter 13",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2ltaS10by1zYWt1cmEtbm8taGFuYXRhYmEtd28tZGVuc2hpLWdlbnRlaS1lZ2FraS1vcm9zaGktdG9rdXRlbi10c3VraS1jaGFwdGVyLTEzLw==",
+      "date": "12 menit yang lalu"
+    },
+    {
       "chapter": "12",
       "title": "Komik Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki Chapter 12",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2ltaS10by1zYWt1cmEtbm8taGFuYXRhYmEtd28tZGVuc2hpLWdlbnRlaS1lZ2FraS1vcm9zaGktdG9rdXRlbi10c3VraS1jaGFwdGVyLTEyLw==",
-      "date": "2 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "11",
       "title": "Komik Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2ltaS10by1zYWt1cmEtbm8taGFuYXRhYmEtd28tZGVuc2hpLWdlbnRlaS1lZ2FraS1vcm9zaGktdG9rdXRlbi10c3VraS1jaGFwdGVyLTExLw==",
-      "date": "1 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "10",
       "title": "Komik Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki Chapter 10",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2ltaS10by1zYWt1cmEtbm8taGFuYXRhYmEtd28tZGVuc2hpLWdlbnRlaS1lZ2FraS1vcm9zaGktdG9rdXRlbi10c3VraS1jaGFwdGVyLTEwLw==",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "9",
@@ -45,7 +51,7 @@
       "chapter": "8",
       "title": "Komik Kimi to Sakura no Hanataba wo – Denshi Gentei Egaki Oroshi Tokuten-tsuki Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2ltaS10by1zYWt1cmEtbm8taGFuYXRhYmEtd28tZGVuc2hpLWdlbnRlaS1lZ2FraS1vcm9zaGktdG9rdXRlbi10c3VraS1jaGFwdGVyLTgv",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "7",
@@ -90,5 +96,5 @@
       "date": "4 bulan yang lalu"
     }
   ],
-  "total_chapters": 12
+  "total_chapters": 13
 }

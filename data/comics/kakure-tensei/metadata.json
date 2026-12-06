@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.32,
-  "scraped_at": "2026-11-27T11:33:32.092147",
+  "scraped_at": "2026-12-06T10:15:09.528931",
   "alternative_titles": "Hidden Reincarnation, Reinkarnasi Tersembunyi, 隠れ転生@COMIC, 隠れ転生, Kakure Tensei",
   "status": "Berjalan",
   "author": "Shijien Oki",
@@ -24,47 +24,53 @@
   "synopsis": "Manga                    Kakure Tensei yang dibuat oleh komikus bernama\n                    Shijien Oki ini bercerita tentang\n                    Di dunia lain di mana hanya kaum bangsawan yang bisa menggunakan sihir, tepatnya di daerah terpencil yang terlupakan.\nSeorang karyawan kantoran berusia 30-an telah bereinkarnasi menjadi Ren (5 tahun), seorang anak desa biasa.\nBaginya, kehidupan santai di pedesaan terasa menyenangkan.\nSetidaknya sampai dia dikerubungi para \"Malaikat Kejam\" (Pretty Angel)...\nPadahal dia ingin bermalas-malasan, tapi dari pagi hingga malam dia harus bermain petak umpet, membacakan cerita, menenangkan tangisan, dan sebagainya. Karena sifatnya yang perhatian, tanpa sadar dia melakukan semuanya dengan sempurna!\n\"Tidak bisa begini terus,\" pikirnya sambil mencari cara untuk bisa bermalas-malasan. Namun suatu hari, desa yang damai tiba-tiba diserang monster.\nKetika anak-anak bandel itu terancam bahaya, Ren yang biasanya tidak pernah bersemangat, akhirnya menggunakan kekuatan yang selama ini dia sembunyikan untuk menghindari masalah—!\nKisah heroik seorang pemuda reinkarnasi santai yang (sambil mengeluh) menjaga anak-anak (dan menyelamatkan negeri)!",
   "chapters": [
     {
+      "chapter": "8",
+      "title": "Komik Kakure Tensei Chapter 8",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTgv",
+      "date": "13 menit yang lalu"
+    },
+    {
       "chapter": "7",
       "title": "Komik Kakure Tensei Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTcv",
-      "date": "10 jam yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "6",
       "title": "Komik Kakure Tensei Chapter 6",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTYv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik Kakure Tensei Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTUv",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "04",
       "title": "Komik Kakure Tensei Chapter 04",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTA0Lw==",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "03",
       "title": "Komik Kakure Tensei Chapter 03",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTAzLw==",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "02",
       "title": "Komik Kakure Tensei Chapter 02",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTAyLw==",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "01",
       "title": "Komik Kakure Tensei Chapter 01",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FrdXJlLXRlbnNlaS1jaGFwdGVyLTAxLw==",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     }
   ],
-  "total_chapters": 7
+  "total_chapters": 8
 }

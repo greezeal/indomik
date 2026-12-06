@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.9,
-  "scraped_at": "2026-12-03T02:12:45.272909",
+  "scraped_at": "2026-12-06T10:12:54.307401",
   "alternative_titles": "死霊魔術の容疑者, Shiryoumajutsu no Yougisha, The Suspects of Necromancy, Suspeitos de Necromancia, Shiryō Majutsu no Yōgisha",
   "status": "Berjalan",
   "author": "Daken (駄犬)",
@@ -24,22 +24,28 @@
   "synopsis": "Manga                    Shiryou Majutsu no Yougisha yang dibuat oleh komikus bernama\n                    Daken (駄犬) ini bercerita tentang\n                    Putri bulan, yang menjadi penyihir untuk mencari cinta daripada keabadian. Apa yang dia cari adalah dunia kebahagiaan. Raja Matahari, dalam usahanya untuk memenangkan cinta putri bulan, menyatakan kekuasaan atas dunia, semua demi satu bukti.\n\nApa kau ingin hidup abadi?\n\nMata merah, kulit putih, rambut emas... Luna, protagonis kami, adalah seorang pesulap magang yang dibeli oleh Khan, seorang penyihir tua lusuh. Luna adalah seorang gadis sombong yang menghabiskan hari-harinya belajar sihir untuk mengesankan Khan, yang tidak tertarik pada apa pun selain studi sihir. Kemudian, raja sebelumnya meninggal karena penyakit, dan pemberontakan meletus di berbagai bagian negara. Kerajaan di ambang kehancuran, tetapi tentara mayat hidup menyerang pemberontak dan menempatkan mereka ke bawah. Siapa di dunia telah menggunakan necromancy terlarang?\n\nBeli Bab Individu:\n\nTaut Tambahan:",
   "chapters": [
     {
+      "chapter": "5",
+      "title": "Komik Shiryou Majutsu no Yougisha Chapter 5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLWNoYXB0ZXItNS8=",
+      "date": "8 menit yang lalu"
+    },
+    {
       "chapter": "4",
       "title": "Komik Shiryou Majutsu no Yougisha Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLWNoYXB0ZXItNC8=",
-      "date": "17 menit yang lalu"
+      "date": "4 hari yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik Shiryou Majutsu no Yougisha Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLWNoYXB0ZXItMy8=",
-      "date": "2 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Shiryou Majutsu no Yougisha Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2hpcnlvdS1tYWp1dHN1LW5vLXlvdWdpc2hhLWNoYXB0ZXItMi8=",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "1",
@@ -48,5 +54,5 @@
       "date": "2 minggu yang lalu"
     }
   ],
-  "total_chapters": 4
+  "total_chapters": 5
 }

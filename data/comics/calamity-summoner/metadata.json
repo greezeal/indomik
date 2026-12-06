@@ -6,7 +6,7 @@
   "type": "Manhua",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-15T10:03:31.319181",
+  "scraped_at": "2026-12-06T10:17:55.538721",
   "alternative_titles": "Invocador de calamidades, Призыватель Плети, 天灾召唤师",
   "status": "Berjalan",
   "author": "JZ",
@@ -19,46 +19,64 @@
   "synopsis": "Manhua                    Calamity Summoner yang dibuat oleh komikus bernama\n                    JZ ini bercerita tentang\n                    Terlahir kembali di dunia lain, sang protagonis bersumpah untuk menyelamatkan umat manusia dengan segala cara, yaitu dengan memanggil setiap bos tingkat bencana untuk bertarung di pihaknya.",
   "chapters": [
     {
+      "chapter": "13",
+      "title": "Komik Calamity Summoner Chapter 13",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci0xMy8=",
+      "date": "12 jam yang lalu"
+    },
+    {
+      "chapter": "12",
+      "title": "Komik Calamity Summoner Chapter 12",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci0xMi8=",
+      "date": "7 hari yang lalu"
+    },
+    {
+      "chapter": "11",
+      "title": "Komik Calamity Summoner Chapter 11",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci0xMS8=",
+      "date": "7 hari yang lalu"
+    },
+    {
       "chapter": "10",
       "title": "Komik Calamity Summoner Chapter 10",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci0xMC8=",
-      "date": "17 jam yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "9",
       "title": "Komik Calamity Summoner Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci05Lw==",
-      "date": "1 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Calamity Summoner Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci04Lw==",
-      "date": "2 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Calamity Summoner Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci03Lw==",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "6",
       "title": "Komik Calamity Summoner Chapter 6",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci02Lw==",
-      "date": "4 minggu yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik Calamity Summoner Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci01Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "4",
       "title": "Komik Calamity Summoner Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvY2FsYW1pdHktc3VtbW9uZXItY2hhcHRlci00Lw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "3",
@@ -79,5 +97,5 @@
       "date": "2 bulan yang lalu"
     }
   ],
-  "total_chapters": 10
+  "total_chapters": 13
 }
