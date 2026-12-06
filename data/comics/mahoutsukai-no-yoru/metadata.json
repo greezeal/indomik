@@ -6,8 +6,8 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.97,
-  "scraped_at": "2026-11-22T03:29:57.152092",
-  "alternative_titles": "魔法使いの夜, Witch on the Holy Night, Mahōtsukai no Yoru - Les évènements de la journée",
+  "scraped_at": "2026-12-06T18:54:52.827011",
+  "alternative_titles": "魔法使いの夜, Witch on the Holy Night, Mahōtsukai no Yoru - Les évènements de la journée, Mahoutsukai no Yoru",
   "status": "Berjalan",
   "author": "TYPE-MOON",
   "illustrator": "Nakatani",
@@ -21,17 +21,29 @@
   "synopsis": "Manga                    Mahoutsukai no Yoru yang dibuat oleh komikus bernama\n                    TYPE-MOON ini bercerita tentang",
   "chapters": [
     {
+      "chapter": "4",
+      "title": "Komik Mahoutsukai no Yoru Chapter 4",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFob3V0c3VrYWktbm8teW9ydS1jaGFwdGVyLTQv",
+      "date": "4 jam yang lalu"
+    },
+    {
+      "chapter": "3",
+      "title": "Komik Mahoutsukai no Yoru Chapter 3",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFob3V0c3VrYWktbm8teW9ydS1jaGFwdGVyLTMv",
+      "date": "1 minggu yang lalu"
+    },
+    {
       "chapter": "2",
       "title": "Komik Mahoutsukai no Yoru Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFob3V0c3VrYWktbm8teW9ydS1jaGFwdGVyLTIv",
-      "date": "1 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Mahoutsukai no Yoru Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFob3V0c3VrYWktbm8teW9ydS1jaGFwdGVyLTEv",
-      "date": "1 hari yang lalu"
+      "date": "2 minggu yang lalu"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 4
 }

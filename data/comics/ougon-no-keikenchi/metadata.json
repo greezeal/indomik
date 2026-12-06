@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 9.02,
-  "scraped_at": "2026-11-11T06:00:04.818462",
+  "scraped_at": "2026-12-06T18:50:56.541680",
   "alternative_titles": "黄金の経験値, The Golden Experience Point, EXP is Golden, Золотой Опыт, Ōgon no Keikenchi, Ougon no Keikenchi",
   "status": "Berjalan",
   "author": "Harajun",
@@ -29,16 +29,22 @@
   "synopsis": "Manga                    Ougon no Keikenchi yang dibuat oleh komikus bernama\n                    Harajun ini bercerita tentang\n                    Boot Hour, Shoot Curse adalah VRMORPG yang tidak memiliki konsep tingkat atau profesi. Sebagai gantinya, pemain harus bertani poin pengalaman untuk mendapatkan keterampilan baru dan meningkatkan status mereka.\nLangka, seorang gadis yang berpartisipasi dalam tes beta tertutup, telah memperoleh keterampilan pembangkangan tersembunyi, yang memungkinkan dia untuk mengubah NPC menjadi bawahannya. Keterampilan juga mentransfer pengalaman poin diperoleh oleh bawahan untuk Rare. Dia menggunakan keterampilan untuk secara bertahap menambahkan NPC baru yang dia temui ke pestanya. Sebagai hasil dari pengalaman yang belum pernah terjadi sebelumnya yang diperoleh dari antek-anteknya, dia mampu berkembang menjadi Raja Iblis.\n\nTaut Tambahan:",
   "chapters": [
     {
+      "chapter": "23",
+      "title": "Komik Ougon no Keikenchi Chapter 23",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3Vnb24tbm8ta2Vpa2VuY2hpLWNoYXB0ZXItMjMv",
+      "date": "3 jam yang lalu"
+    },
+    {
       "chapter": "22",
       "title": "Komik Ougon no Keikenchi Chapter 22",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3Vnb24tbm8ta2Vpa2VuY2hpLWNoYXB0ZXItMjIv",
-      "date": "11 menit yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "21",
       "title": "Komik Ougon no Keikenchi Chapter 21",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3Vnb24tbm8ta2Vpa2VuY2hpLWNoYXB0ZXItMjEv",
-      "date": "5 bulan yang lalu"
+      "date": "6 bulan yang lalu"
     },
     {
       "chapter": "20",
@@ -50,13 +56,13 @@
       "chapter": "19",
       "title": "Komik Ougon no Keikenchi Chapter 19",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3Vnb24tbm8ta2Vpa2VuY2hpLWNoYXB0ZXItMTkv",
-      "date": "8 bulan yang lalu"
+      "date": "9 bulan yang lalu"
     },
     {
       "chapter": "18",
       "title": "Komik Ougon no Keikenchi Chapter 18",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3Vnb24tbm8ta2Vpa2VuY2hpLWNoYXB0ZXItMTgv",
-      "date": "10 bulan yang lalu"
+      "date": "11 bulan yang lalu"
     },
     {
       "chapter": "17",
@@ -161,5 +167,5 @@
       "date": "3 tahun yang lalu"
     }
   ],
-  "total_chapters": 22
+  "total_chapters": 23
 }
