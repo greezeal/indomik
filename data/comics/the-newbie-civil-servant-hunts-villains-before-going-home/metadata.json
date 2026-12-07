@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.27,
-  "scraped_at": "2026-12-04T13:50:04.139868",
+  "scraped_at": "2026-12-07T22:53:22.615937",
   "alternative_titles": "Rookie Public Servant Hunts Villains and Leaves Work on Time, 신입 공무원은 빌런 잡고 퇴근합니다",
   "status": "Berjalan",
   "author": "Hwang Si-Woo",
@@ -19,28 +19,34 @@
   "synopsis": "Manhwa                    The Newbie Civil Servant Hunts Villains Before Going Home yang dibuat oleh komikus bernama\n                    Hwang Si-Woo ini bercerita tentang",
   "chapters": [
     {
+      "chapter": "14",
+      "title": "Komik The Newbie Civil Servant Hunts Villains Before Going Home Chapter 14",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLW5ld2JpZS1jaXZpbC1zZXJ2YW50LWh1bnRzLXZpbGxhaW5zLWJlZm9yZS1nb2luZy1ob21lLWNoYXB0ZXItMTQv",
+      "date": "8 menit yang lalu"
+    },
+    {
       "chapter": "13",
       "title": "Komik The Newbie Civil Servant Hunts Villains Before Going Home Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLW5ld2JpZS1jaXZpbC1zZXJ2YW50LWh1bnRzLXZpbGxhaW5zLWJlZm9yZS1nb2luZy1ob21lLWNoYXB0ZXItMTMv",
-      "date": "6 menit yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "12",
       "title": "Komik The Newbie Civil Servant Hunts Villains Before Going Home Chapter 12",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLW5ld2JpZS1jaXZpbC1zZXJ2YW50LWh1bnRzLXZpbGxhaW5zLWJlZm9yZS1nb2luZy1ob21lLWNoYXB0ZXItMTIv",
-      "date": "1 minggu yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "11",
       "title": "Komik The Newbie Civil Servant Hunts Villains Before Going Home Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLW5ld2JpZS1jaXZpbC1zZXJ2YW50LWh1bnRzLXZpbGxhaW5zLWJlZm9yZS1nb2luZy1ob21lLWNoYXB0ZXItMTEv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "10",
       "title": "Komik The Newbie Civil Servant Hunts Villains Before Going Home Chapter 10",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLW5ld2JpZS1jaXZpbC1zZXJ2YW50LWh1bnRzLXZpbGxhaW5zLWJlZm9yZS1nb2luZy1ob21lLWNoYXB0ZXItMTAv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "9",
@@ -97,5 +103,5 @@
       "date": "2 bulan yang lalu"
     }
   ],
-  "total_chapters": 13
+  "total_chapters": 14
 }

@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-12-01T06:20:54.412176",
+  "scraped_at": "2026-12-07T22:51:50.300970",
   "alternative_titles": "Save the Ocean Sunfish Princess!, Save Princess Sunfish!, 개복치 공주를 살려라!",
   "status": "Berjalan",
   "author": "Kkulbeol",
@@ -20,59 +20,65 @@
   "synopsis": "Manhwa                    Save the Sunfish Princess! yang dibuat oleh komikus bernama\n                    Kkulbeol ini bercerita tentang\n                    Bambieta, Kanselir yang ditikam dan dibunuh oleh pedang Lusley - yang sangat raja ia dibesarkan ke takhta. Di ambang kematian, dia memasuki kontrak dengan monster misterius dan menyesal 10 tahun ke masa lalu.\n\nKontraknya hanya memiliki satu syarat: Tempat Nenya, seorang gadis biasa, di atas takhta Kekaisaran Karia.\nNamun, jika Nenya meninggal, Bambieta dipaksa untuk mundur ke masa lalu sekali lagi.\n\nAmbisi percaya dirinya adalah..",
   "chapters": [
     {
+      "chapter": "10",
+      "title": "Komik Save the Sunfish Princess! Chapter 10",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTEwLw==",
+      "date": "4 menit yang lalu"
+    },
+    {
       "chapter": "9",
       "title": "Komik Save the Sunfish Princess! Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTkv",
-      "date": "3 jam yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik Save the Sunfish Princess! Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTgv",
-      "date": "1 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Save the Sunfish Princess! Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTcv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "6",
       "title": "Komik Save the Sunfish Princess! Chapter 6",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTYv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik Save the Sunfish Princess! Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTUv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "4",
       "title": "Komik Save the Sunfish Princess! Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTQv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik Save the Sunfish Princess! Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTMv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Save the Sunfish Princess! Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTIv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Save the Sunfish Princess! Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2F2ZS10aGUtc3VuZmlzaC1wcmluY2Vzcy1jaGFwdGVyLTEv",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     }
   ],
-  "total_chapters": 9
+  "total_chapters": 10
 }

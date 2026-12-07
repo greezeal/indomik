@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.18,
-  "scraped_at": "2026-12-05T12:03:56.599809",
+  "scraped_at": "2026-12-07T22:52:20.484925",
   "alternative_titles": "青春マッチングアプリ, Youth Matching App, Aplikasi Perjodohan Masa Muda, Seishun Matching Appli",
   "status": "Berjalan",
   "author": "Enoshima Abyss",
@@ -22,16 +22,28 @@
   "synopsis": "Manga                    Seishun Matching Appli yang dibuat oleh komikus bernama\n                    Enoshima Abyss ini bercerita tentang\n                    Di HP Yuukei Nagino, seorang anak SMA yang udah menyerah sama masa muda, tiba-tiba terpasang sebuah aplikasi misterius. Nama aplikasinya adalah AOHAKO,Aplikasi itu bakal ngasih hadiah kalau kita menyelesaikan misi-misi buat menjalani 'masa muda yang seharusnya' bareng pasangan yang terpilih. Dan yang jadi pasangan masa mudanya ternyata... Hana Hanamiya, cewek cantik dari kelasnya sendiri! Katanya, dia mau menjalankan misi-misi itu demi mewujudkan mimpinya sendiri. Buat tahu sebenarnya apa itu masa muda, sekaligus mewujudkan mimpi Hana, Yuukei pun menjalankan setiap misi yang dikirim kepadanya. Tapi— Kisah cinta komedi anak sekolah tentang masa muda, yang bermula dari sebuah aplikasi misterius!",
   "chapters": [
     {
+      "chapter": "10",
+      "title": "Komik Seishun Matching Appli Chapter 10",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpc2h1bi1tYXRjaGluZy1hcHBsaS1jaGFwdGVyLTEwLw==",
+      "date": "6 menit yang lalu"
+    },
+    {
+      "chapter": "9",
+      "title": "Komik Seishun Matching Appli Chapter 9",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpc2h1bi1tYXRjaGluZy1hcHBsaS1jaGFwdGVyLTkv",
+      "date": "1 hari yang lalu"
+    },
+    {
       "chapter": "8",
       "title": "Komik Seishun Matching Appli Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpc2h1bi1tYXRjaGluZy1hcHBsaS1jaGFwdGVyLTgv",
-      "date": "9 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Seishun Matching Appli Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpc2h1bi1tYXRjaGluZy1hcHBsaS1jaGFwdGVyLTcv",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "2",
@@ -46,5 +58,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 4
+  "total_chapters": 6
 }
