@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-12-03T02:16:39.140789",
+  "scraped_at": "2026-12-08T20:21:29.959578",
   "alternative_titles": "Als Antagonistin lebt es sich gar nicht schlecht, Angnyeoraseo Pyeonhago Joeundeyo?, Being a Wicked Woman Is Comfortable and Pleasant, Being a Wicked Woman Is Much Better, Bycie złoczyńcą ma swoje plusy, Isn\\'t Being a Wicked Woman Much Better?, Làm ác nữ",
   "status": "Berjalan",
   "author": "Mang Go-Kim, Mindo",
@@ -21,22 +21,28 @@
   "synopsis": "Manhwa                    What’s Wrong With Being the Villainess? yang dibuat oleh komikus bernama\n                    Mang Go-Kim, Mindo ini bercerita tentang\n                    Dohee hidup sebagai orang yang mudah ditindas, meninggal dengan menyedihkan, dan terlahir kembali dalam sebuah novel sebagai penjahat terkenal. Namun ternyata kehidupan barunya tidak tanpa keuntungan, karena Deborah Seymour juga merupakan penjahat terkaya yang masih hidup. Sekarang, yang tersisa baginya hanyalah bersembunyi dan menikmati gaya hidupnya yang bebas... jika bukan karena kenyataan bahwa Deborah ditakdirkan untuk dikirim ke biara! Akankah mantan orang yang selalu ditindas ini menemukan cara untuk menghindari akhir tragis lainnya, atau akankah tantangan menjadi penjahat terlalu berat baginya?",
   "chapters": [
     {
+      "chapter": "113",
+      "title": "Komik What’s Wrong With Being the Villainess? Chapter 113",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTExMy8=",
+      "date": "24 menit yang lalu"
+    },
+    {
       "chapter": "112",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 112",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTExMi8=",
-      "date": "2 jam yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "111",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 111",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTExMS8=",
-      "date": "5 jam yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "110",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 110",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTExMC8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "109",
@@ -54,13 +60,13 @@
       "chapter": "107",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 107",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTEwNy8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "106",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 106",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTEwNi8=",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "105",
@@ -96,7 +102,7 @@
       "chapter": "100",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 100",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTEwMC8=",
-      "date": "4 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     },
     {
       "chapter": "99",
@@ -114,7 +120,7 @@
       "chapter": "97",
       "title": "Komik What’s Wrong With Being the Villainess? Chapter 97",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2hhdHMtd3Jvbmctd2l0aC1iZWluZy10aGUtdmlsbGFpbmVzcy1jaGFwdGVyLTk3Lw==",
-      "date": "5 bulan yang lalu"
+      "date": "6 bulan yang lalu"
     },
     {
       "chapter": "96",
@@ -693,5 +699,5 @@
       "date": "6 bulan yang lalu"
     }
   ],
-  "total_chapters": 112
+  "total_chapters": 113
 }
