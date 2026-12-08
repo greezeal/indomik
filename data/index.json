@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T22:58:46.030458",
-  "total_comics": 2783,
+  "last_updated": "2026-12-08T08:03:25.322202",
+  "total_comics": 2784,
   "comics": [
     {
       "slug": "134898-mercenary-enrollment",
@@ -392,7 +392,7 @@
       "type": "Manhwa",
       "status": "Berjalan",
       "rating": 8.45,
-      "total_chapters": 104
+      "total_chapters": 109
     },
     {
       "slug": "male-god-your-persona-has-collapsed",
@@ -22265,6 +22265,14 @@
       "status": "Berjalan",
       "rating": 7.0,
       "total_chapters": 12
+    },
+    {
+      "slug": "962548-dandadan",
+      "title": "DANDADAN",
+      "type": "Manga",
+      "status": "Berjalan",
+      "rating": 9.4,
+      "total_chapters": 258
     }
   ]
 }
