@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 9.0,
-  "scraped_at": "2026-12-05T03:11:27.870264",
+  "scraped_at": "2026-12-09T18:54:21.476685",
   "alternative_titles": "Hyeong-ah, na gwiyeobji?, 형아, 나 귀엽지?, My Brother and His Gift, Brother, Aren't I Cute?, だいしゅき、にーちゃ！, 哥哥我可爱吗？, Brother, Am I Cute?",
   "status": "Berjalan",
   "author": "Geulyu (글유), Lee Ji-An (이지안)",
@@ -23,28 +23,58 @@
   "synopsis": "Manhwa                    Brother, Am I Cute? yang dibuat oleh komikus bernama\n                    Geulyu (글유), Lee Ji-An (이지안) ini bercerita tentang\n                    Setelah kehilangan orangtuanya dalam kecelakaan mobil tragis, mahasiswa Lee Sihyuk ditinggal sendirian untuk membesarkan adiknya, Siha. Dalam rangka untuk melakukannya, Sihyuk memutuskan untuk mengikuti jejak ayahnya dan menjadi penerjemah. Sementara bekerja untuk melamar pekerjaan, ia tiba-tiba menemukan dirinya berpengetahuan tentang hal-hal dia tidak pernah belajar dan mulai mendapatkan pengakuan sebagai ajaib terjemahan! Tapi bahkan dengan kemampuan baru yang misterius, Sihyuk benar-benar menyeimbangkan pekerjaan dan sekolah, semua ketika membesarkan 3-tahun-tua?",
   "chapters": [
     {
+      "chapter": "110",
+      "title": "Komik Brother, Am I Cute? Chapter 110",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMTAv",
+      "date": "2 jam yang lalu"
+    },
+    {
+      "chapter": "109",
+      "title": "Komik Brother, Am I Cute? Chapter 109",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDkv",
+      "date": "24 jam yang lalu"
+    },
+    {
+      "chapter": "108",
+      "title": "Komik Brother, Am I Cute? Chapter 108",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDgv",
+      "date": "1 hari yang lalu"
+    },
+    {
+      "chapter": "107",
+      "title": "Komik Brother, Am I Cute? Chapter 107",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDcv",
+      "date": "3 hari yang lalu"
+    },
+    {
+      "chapter": "106",
+      "title": "Komik Brother, Am I Cute? Chapter 106",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDYv",
+      "date": "4 hari yang lalu"
+    },
+    {
       "chapter": "105",
       "title": "Komik Brother, Am I Cute? Chapter 105",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDUv",
-      "date": "4 menit yang lalu"
+      "date": "5 hari yang lalu"
     },
     {
       "chapter": "104",
       "title": "Komik Brother, Am I Cute? Chapter 104",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDQv",
-      "date": "3 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "103",
       "title": "Komik Brother, Am I Cute? Chapter 103",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDMv",
-      "date": "4 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "102",
       "title": "Komik Brother, Am I Cute? Chapter 102",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci0xMDIv",
-      "date": "4 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "101",
@@ -86,7 +116,7 @@
       "chapter": "95",
       "title": "Komik Brother, Am I Cute? Chapter 95",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYnJvdGhlci1hbS1pLWN1dGUtY2hhcHRlci05NS8=",
-      "date": "4 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     },
     {
       "chapter": "94",
@@ -653,5 +683,5 @@
       "date": "3 tahun yang lalu"
     }
   ],
-  "total_chapters": 105
+  "total_chapters": 110
 }

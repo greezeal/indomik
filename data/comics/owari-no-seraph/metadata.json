@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.56,
-  "scraped_at": "2026-12-06T10:18:17.601055",
+  "scraped_at": "2026-12-09T18:49:53.680151",
   "alternative_titles": "Seraph of the End: Kıyamet Meleği, Seraph of the End: Serafin Dni Ostatnich, Последний Серафим, اسرافیل پایانی, سيراف النهاية, 終わりのセラフ, 终结的炽天使, Le Séraphin de la Fin, Seraph of the End, Seraph of the End: Vampire Reign, Owari no Serafu, Thiên Thần Diệt Thế, سراف پایانی, سيراف النهاية (Arabic), เทวทูตแห่งโลกมืด, 종말의 세라프, Owari no Seraph",
   "status": "Berjalan",
   "author": "Furuya Daisuke, Kagami Takaya",
@@ -36,16 +36,22 @@
   "synopsis": "Manga                    Owari no Seraph yang dibuat oleh komikus bernama\n                    Furuya Daisuke, Kagami Takaya ini bercerita tentang\n                    Suatu hari, virus misterius muncul di Bumi Yang membunuh setiap manusia terinfeksi di atas usia 13. Pada saat yang sama, vampir muncul dari reses gelap dunia dan memperbudak umat manusia. Masuklah Hiakuya Yuuichiou, seorang anak muda, yang bersama dengan anak-anak lainnya dari panti asuhan, diperlakukan sebagai ternak oleh vampir. Bahkan dalam tahanan, Yuuichiou mimpi besar. Dia bermimpi membunuh vampir. Dia bermimpi membunuh mereka semua.",
   "chapters": [
     {
+      "chapter": "159",
+      "title": "Komik Owari no Seraph Chapter 159",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3dhcmktbm8tc2VyYXBoLWNoYXB0ZXItMTU5Lw==",
+      "date": "5 menit yang lalu"
+    },
+    {
       "chapter": "158",
       "title": "Komik Owari no Seraph Chapter 158",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3dhcmktbm8tc2VyYXBoLWNoYXB0ZXItMTU4Lw==",
-      "date": "15 jam yang lalu"
+      "date": "4 hari yang lalu"
     },
     {
       "chapter": "157",
       "title": "Komik Owari no Seraph Chapter 157",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3dhcmktbm8tc2VyYXBoLWNoYXB0ZXItMTU3Lw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "156",
@@ -363,7 +369,7 @@
       "chapter": "103",
       "title": "Komik Owari no Seraph Chapter 103",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvb3dhcmktbm8tc2VyYXBoLWNoYXB0ZXItMTAzLw==",
-      "date": "5 tahun yang lalu"
+      "date": "6 tahun yang lalu"
     },
     {
       "chapter": "102",
@@ -972,5 +978,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 156
+  "total_chapters": 157
 }
