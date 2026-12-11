@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.86,
-  "scraped_at": "2026-12-07T00:45:55.409394",
+  "scraped_at": "2026-12-11T17:13:16.196783",
   "alternative_titles": "Хвост Фей: Ре:Фантазия",
   "status": "Berjalan",
   "author": "Mashima Hiro",
@@ -21,11 +21,17 @@
   "synopsis": "Manga                    Fairy Tail Re:Fantasia yang dibuat oleh komikus bernama\n                    Mashima Hiro ini bercerita tentang\n                    Untuk merayakan seri 20 ulang tahun, Fairy TAIL kembali dengan 9 bab mingguan baru!",
   "chapters": [
     {
+      "chapter": "2",
+      "title": "Komik Fairy Tail Re:Fantasia Chapter 2",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZmFpcnktdGFpbC1yZWZhbnRhc2lhLWNoYXB0ZXItMi8=",
+      "date": "26 menit yang lalu"
+    },
+    {
       "chapter": "1",
       "title": "Komik Fairy Tail Re:Fantasia Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvZmFpcnktdGFpbC1yZWZhbnRhc2lhLWNoYXB0ZXItMS8=",
-      "date": "17 menit yang lalu"
+      "date": "5 hari yang lalu"
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 2
 }

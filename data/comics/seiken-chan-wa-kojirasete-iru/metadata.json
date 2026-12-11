@@ -2,15 +2,16 @@
   "slug": "seiken-chan-wa-kojirasete-iru",
   "title": "Seiken-chan wa Kojirasete Iru",
   "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva29taWsvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUv",
-  "cover_url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMDYvS29taWstU2Vpa2VuLWNoYW4td2EtS29qaXJhc2V0ZS1JcnUtMjIyeDMxOS5qcGc=",
+  "cover_url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd3AtY29udGVudC91cGxvYWRzLzIwMjYvMTAvbWFzdGVyaW1hZ2Utc2VyaWVzLzQyNzIyMy8wY2M3NmQzZC1mNjYzLTQwODYtOGE4Mi0xZWEyNWQ3MzZiN2Qva29taWstc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtMjIyeDMxOS5qcGc=",
   "type": "Manga",
   "is_colored": false,
-  "rating": 7.0,
-  "scraped_at": "2026-10-10T01:28:24.245802",
-  "alternative_titles": "聖剣ちゃんはこじらせている, Seiken-chan Is Complicated, Seiken-chan yang Rumit",
+  "rating": 8.68,
+  "scraped_at": "2026-12-11T17:09:46.605274",
+  "alternative_titles": "聖剣ちゃんはこじらせている, Seiken-chan is Complicated, Seiken-chan yang Rumit, Seiken-chan wa Kojirasete Iru",
   "status": "Berjalan",
   "author": "Tsumikidou",
   "illustrator": "Tsumikidou",
+  "demographic": "Shounen",
   "themes": [
     "Magic",
     "Monsters"
@@ -21,38 +22,44 @@
     "Fantasy",
     "Romance"
   ],
-  "synopsis": "Manga                    Seiken-chan wa Kojirasete Iru yang dibuat oleh komikus bernama\n                    Tsumikidou ini bercerita tentang\n                    Petualang malas bernama Alba sedang mencari harta karun untuk menjalani hidup yang mudah. ​​Secara kebetulan, ia menemukan pedang suci legendaris yang dihuni oleh roh pedang suci yang pemarah dan bengkok. Ini adalah fantasi komedi romantis dan pertempuran yang dikisahkan oleh seorang petualang malas dan pedang suci yang tsundere.",
+  "synopsis": "Manga                    Seiken-chan wa Kojirasete Iru yang dibuat oleh komikus bernama\n                    Tsumikidou ini bercerita tentang\n                    Alba, seorang petualang pemalas yang ingin kaya agar bisa hidup santai, tanpa sengaja memperoleh Holy Sword (Seiken) legendaris. Namun, di dalam pedang itu bersemayam roh Holy Sword (Seiken) yang tsundere, rumit, dan tidak percaya pada manusia. Kisah fantasi aksi dan komedi romantis pun dimulai antara petualang yang malas dan Holy Sword (Seiken)-chan yang sulit jujur pada perasaannya.",
   "chapters": [
+    {
+      "chapter": "6",
+      "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 6",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci02Lw==",
+      "date": "16 menit yang lalu"
+    },
     {
       "chapter": "5",
       "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci01Lw==",
-      "date": "1 jam yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "4",
       "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci00Lw==",
-      "date": "1 jam yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci0zLw==",
-      "date": "2 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci0yLw==",
-      "date": "3 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Seiken-chan wa Kojirasete Iru Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvc2Vpa2VuLWNoYW4td2Eta29qaXJhc2V0ZS1pcnUtY2hhcHRlci0xLw==",
-      "date": "3 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     }
   ],
-  "total_chapters": 5
+  "total_chapters": 6
 }

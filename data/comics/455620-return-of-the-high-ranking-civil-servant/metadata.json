@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 8.4,
-  "scraped_at": "2026-12-08T08:00:28.718335",
+  "scraped_at": "2026-12-11T17:10:55.280114",
   "alternative_titles": "The Civil Servant of the Sword Returns, La regresión del funcionario de gobierno más fuerte, Regression of the Prosecutorial Official, 검신급 공무원의 회귀, Return of the Sword God-Rank Civil Servant, 剑神级的公务员回归, 剣聖公務員の返り咲き, 劍神公務員歸來, A Regressão do Promotor Mestre da Espada, 剑神级公务员回归, Return of the High-Ranking Civil Servant",
   "status": "Berjalan",
   "author": "zary (자리), 갯강구",
@@ -23,22 +23,28 @@
   "synopsis": "Manhwa                    Return of the High-Ranking Civil Servant yang dibuat oleh komikus bernama\n                    zary (자리), 갯강구 ini bercerita tentang\n                    Bangsa ini berdengung tentang Ahn Suho, pemain baru yang menyerah hidup kekayaan untuk menjadi PNS. Mereka tidak menyadari bahwa Suho sudah menjadi PNS sebelumnya... dalam kehidupan masa lalunya sebelum ia dibunuh oleh timnya sendiri!\n\nSekarang, Suho keluar untuk menyelamatkan negara dari sampah terburuk kriminal dengan mendapatkan kekuatan untuk menghentikan mereka sebelum mereka dapat menyerang.\n\nSuho bisa kekuasaan dan melindungi bangsa, bahkan jika itu berarti mulai dari awal lagi sepenuhnya? Atau keadilan akan digagalkan sekali lagi?",
   "chapters": [
     {
+      "chapter": "99",
+      "title": "Komik Return of the High-Ranking Civil Servant Chapter 99",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTk5Lw==",
+      "date": "19 menit yang lalu"
+    },
+    {
       "chapter": "98",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 98",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTk4Lw==",
-      "date": "13 jam yang lalu"
+      "date": "4 hari yang lalu"
     },
     {
       "chapter": "97",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 97",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTk3Lw==",
-      "date": "2 hari yang lalu"
+      "date": "5 hari yang lalu"
     },
     {
       "chapter": "96",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 96",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTk2Lw==",
-      "date": "3 hari yang lalu"
+      "date": "6 hari yang lalu"
     },
     {
       "chapter": "95",
@@ -56,7 +62,7 @@
       "chapter": "93",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 93",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTkzLw==",
-      "date": "6 bulan yang lalu"
+      "date": "7 bulan yang lalu"
     },
     {
       "chapter": "92",
@@ -110,7 +116,7 @@
       "chapter": "84",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 84",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTg0Lw==",
-      "date": "8 bulan yang lalu"
+      "date": "9 bulan yang lalu"
     },
     {
       "chapter": "83",
@@ -134,7 +140,7 @@
       "chapter": "80",
       "title": "Komik Return of the High-Ranking Civil Servant Chapter 80",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvcmV0dXJuLW9mLXRoZS1oaWdoLXJhbmtpbmctY2l2aWwtc2VydmFudC1jaGFwdGVyLTgwLw==",
-      "date": "9 bulan yang lalu"
+      "date": "10 bulan yang lalu"
     },
     {
       "chapter": "79",
@@ -611,5 +617,5 @@
       "date": "2 tahun yang lalu"
     }
   ],
-  "total_chapters": 98
+  "total_chapters": 99
 }

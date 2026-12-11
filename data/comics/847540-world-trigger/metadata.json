@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 9.02,
-  "scraped_at": "2026-12-01T06:18:56.683397",
+  "scraped_at": "2026-12-11T17:05:05.988536",
   "alternative_titles": "ワールドトリガー, 境界触发者, 境界觸發者, Jìngjiè chùfā zhě, وورلد تريغر, Импульс мира, Waarudo Torigaa, Waatori, WorTri, Wārudo Torigā, Wātori, ورلد تريغر, เวิลด์ ทริกเกอร์ (NED), ワートリ, World Trigger",
   "status": "Berjalan",
   "author": "Ashihara Daisuke",
@@ -28,10 +28,16 @@
   "synopsis": "Manga                    World Trigger yang dibuat oleh komikus bernama\n                    Ashihara Daisuke ini bercerita tentang\n                    Sebuah gerbang ke dimensi lain telah meledak terbuka, dan dari itu muncul raksasa makhluk tak terkalahkan yang mengancam semua umat manusia. Satu-satunya pertahanan bumi adalah kelompok prajurit misterius yang telah memilih teknologi alien untuk melawan!",
   "chapters": [
     {
+      "chapter": "264",
+      "title": "Komik World Trigger Chapter 264",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI2NC8=",
+      "date": "7 menit yang lalu"
+    },
+    {
       "chapter": "263",
       "title": "Komik World Trigger Chapter 263",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI2My8=",
-      "date": "3 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "262",
@@ -43,7 +49,7 @@
       "chapter": "261",
       "title": "Komik World Trigger Chapter 261",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI2MS8=",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "260",
@@ -61,7 +67,7 @@
       "chapter": "258",
       "title": "Komik World Trigger Chapter 258",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI1OC8=",
-      "date": "4 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     },
     {
       "chapter": "257",
@@ -73,7 +79,7 @@
       "chapter": "256",
       "title": "Komik World Trigger Chapter 256",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI1Ni8=",
-      "date": "5 bulan yang lalu"
+      "date": "6 bulan yang lalu"
     },
     {
       "chapter": "255",
@@ -97,7 +103,7 @@
       "chapter": "252",
       "title": "Komik World Trigger Chapter 252",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTI1Mi8=",
-      "date": "8 bulan yang lalu"
+      "date": "9 bulan yang lalu"
     },
     {
       "chapter": "251",
@@ -223,13 +229,13 @@
       "chapter": "234",
       "title": "Komik World Trigger Chapter 234",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTIzNC8=",
-      "date": "3 tahun yang lalu"
+      "date": "4 tahun yang lalu"
     },
     {
       "chapter": "233",
       "title": "Komik World Trigger Chapter 233",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTIzMy8=",
-      "date": "3 tahun yang lalu"
+      "date": "4 tahun yang lalu"
     },
     {
       "chapter": "232",
@@ -379,7 +385,7 @@
       "chapter": "208",
       "title": "Komik World Trigger Chapter 208",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd29ybGQtdHJpZ2dlci1jaGFwdGVyLTIwOC8=",
-      "date": "5 tahun yang lalu"
+      "date": "6 tahun yang lalu"
     },
     {
       "chapter": "207.2",
@@ -1612,5 +1618,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 264
+  "total_chapters": 265
 }

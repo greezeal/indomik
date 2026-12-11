@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.22,
-  "scraped_at": "2026-12-07T00:45:57.811945",
+  "scraped_at": "2026-12-11T17:08:50.388669",
   "alternative_titles": "Kamudo, KAMUDO 風の神門, KAMUDO: The Wind God Gate, Kaze no Kamudo, 風の神門",
   "status": "Berjalan",
   "author": "Himekawa Akira",
@@ -23,11 +23,35 @@
   "synopsis": "Manga                    KAMUDO – Kaze no Kamudo yang dibuat oleh komikus bernama\n                    Himekawa Akira ini bercerita tentang\n                    Sebelum manusia mengklaim tempat mereka dalam sejarah, surga skybound Hinoaruchi diperintah oleh makhluk demi- makhluk yang muncul setengah manusia, setengah binatang. Dunia berkembang di bawah kedamaian lemah dipelihara oleh demi- naga dari Ryujinkyo, sampai ramalan memprediksi fajar era baru diselimuti ketidakpastian. Dengan nasib dunia yang tergantung pada keseimbangan, akankah kelahiran Kamuna, anak manusia pertama, membawa bencana atau keselamatan?",
   "chapters": [
     {
+      "chapter": "3.1",
+      "title": "Komik KAMUDO – Kaze no Kamudo Chapter 3.1",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FtdWRvLWthemUtbm8ta2FtdWRvLWNoYXB0ZXItMy0xLw==",
+      "date": "14 menit yang lalu"
+    },
+    {
+      "chapter": "2.2",
+      "title": "Komik KAMUDO – Kaze no Kamudo Chapter 2.2",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FtdWRvLWthemUtbm8ta2FtdWRvLWNoYXB0ZXItMi0yLw==",
+      "date": "1 hari yang lalu"
+    },
+    {
+      "chapter": "2.1",
+      "title": "Komik KAMUDO – Kaze no Kamudo Chapter 2.1",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FtdWRvLWthemUtbm8ta2FtdWRvLWNoYXB0ZXItMi0xLw==",
+      "date": "2 hari yang lalu"
+    },
+    {
+      "chapter": "1.2",
+      "title": "Komik KAMUDO – Kaze no Kamudo Chapter 1.2",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FtdWRvLWthemUtbm8ta2FtdWRvLWNoYXB0ZXItMS0yLw==",
+      "date": "3 hari yang lalu"
+    },
+    {
       "chapter": "1.1",
       "title": "Komik KAMUDO – Kaze no Kamudo Chapter 1.1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva2FtdWRvLWthemUtbm8ta2FtdWRvLWNoYXB0ZXItMS0xLw==",
-      "date": "18 menit yang lalu"
+      "date": "5 hari yang lalu"
     }
   ],
-  "total_chapters": 1
+  "total_chapters": 5
 }

@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 9.21,
-  "scraped_at": "2026-12-10T08:00:41.714370",
+  "scraped_at": "2026-12-11T17:12:26.394372",
   "alternative_titles": "茜部先生は照れ知らず, Akanabe-sensei Doesn't Know About Embarrassment, 茜部老师不会害羞, Akanabe-sensei Chẳng Biết Xấu Hổ Là Gì, Akanebe-sensei is Shameless, 아카나베 선생님은 부끄러움을 몰라, Akanabe-sensei wa Tereshirazu",
   "status": "Berjalan",
   "author": "Naoya Tajimi",
@@ -20,28 +20,40 @@
   "synopsis": "Manga                    Akanabe-sensei wa Tereshirazu yang dibuat oleh komikus bernama\n                    Naoya Tajimi ini bercerita tentang\n                    Kouki Sakieda adalah asisten Akira Akanabe, seniman manga yang dia kagumi, yang selalu mencoba memujinya. Sakieda khawatir bahwa ia akan berakhir jatuh cinta padanya jika situasi ini berlanjut. Kemudian Akanabe tiba-tiba meminta dia untuk pergi keluar dengan dia...",
   "chapters": [
     {
+      "chapter": "48.5",
+      "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 48.5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00OC01Lw==",
+      "date": "23 menit yang lalu"
+    },
+    {
+      "chapter": "48",
+      "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 48",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00OC8=",
+      "date": "15 jam yang lalu"
+    },
+    {
       "chapter": "47",
       "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 47",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00Ny8=",
-      "date": "13 jam yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "46",
       "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 46",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00Ni8=",
-      "date": "19 jam yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "45",
       "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 45",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00NS8=",
-      "date": "1 hari yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "44",
       "title": "Komik Akanabe-sensei wa Tereshirazu Chapter 44",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYWthbmFiZS1zZW5zZWktd2EtdGVyZXNoaXJhenUtY2hhcHRlci00NC8=",
-      "date": "7 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "43",
@@ -308,5 +320,5 @@
       "date": "3 tahun yang lalu"
     }
   ],
-  "total_chapters": 48
+  "total_chapters": 50
 }
