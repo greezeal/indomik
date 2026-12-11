@@ -6,8 +6,8 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.0,
-  "scraped_at": "2026-11-27T11:33:20.570709",
-  "alternative_titles": "Mamono (Mandragora) Tte Baretara Toubatsu Desu Ka?: Hana No Majo No Hohoemi Wa Kanchigai No Tane Wo Maku, 魔物(マンドラゴラ)ってバレたら討伐ですか? ～花の魔女のほほえみは勘違いの種を蒔く～,, If They Find Out I\\'m a Mandrake, Do I Get Slayed...?",
+  "scraped_at": "2026-12-11T01:28:52.524877",
+  "alternative_titles": "Mamono (Mandragora) Tte Baretara Toubatsu Desu Ka?: Hana No Majo No Hohoemi Wa Kanchigai No Tane Wo Maku, 魔物(マンドラゴラ)ってバレたら討伐ですか? ～花の魔女のほほえみは勘違いの種を蒔く～,, If They Find Out I'm a Mandrake, Do I Get Slayed...?",
   "status": "Berjalan",
   "author": "Mikura",
   "illustrator": "Mikura",
@@ -24,34 +24,40 @@
   "synopsis": "Manga                    Mamono (Mandragora) tte Baretara Toubatsu desu ka? yang dibuat oleh komikus bernama\n                    Mikura ini bercerita tentang\n                    Setelah mengalami akhir yang tragis, Misaki bereinkarnasi sebagai mandrake luar biasa yang berubah menjadi monster mematikan hanya dengan berteriak! Bertekad untuk akhirnya menikmati kehidupan (manusia?) yang bahagia, dia berhasil mengambil wujud manusia, tetapi ketidakmampuannya untuk berbicara menyebabkan berbagai macam kesalahpahaman, yang membuat orang-orang memujanya sebagai \"Penyihir Bunga\"... Sambil takut diburu jika jati dirinya yang sebenarnya terungkap, dia berjuang untuk mencapai kehidupan yang damai!!",
   "chapters": [
     {
+      "chapter": "12.1",
+      "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 12.1",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci0xMi0xLw==",
+      "date": "13 menit yang lalu"
+    },
+    {
       "chapter": "11.2",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 11.2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci0xMS0yLw==",
-      "date": "10 jam yang lalu"
+      "date": "2 minggu yang lalu"
     },
     {
       "chapter": "11.1",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 11.1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci0xMS0xLw==",
-      "date": "2 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "10.2",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 10.2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci0xMC0yLw==",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "10.1",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 10.1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci0xMC0xLw==",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "9.2",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 9.2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci05LTIv",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "9.1",
@@ -69,13 +75,13 @@
       "chapter": "8.1",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 8.1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci04LTEv",
-      "date": "3 bulan yang lalu"
+      "date": "4 bulan yang lalu"
     },
     {
       "chapter": "7.2",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 7.2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci03LTIv",
-      "date": "4 bulan yang lalu"
+      "date": "5 bulan yang lalu"
     },
     {
       "chapter": "7.1",
@@ -87,7 +93,7 @@
       "chapter": "6.2",
       "title": "Komik Mamono (Mandragora) tte Baretara Toubatsu desu ka? Chapter 6.2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbWFtb25vLW1hbmRyYWdvcmEtdHRlLWJhcmV0YXJhLXRvdWJhdHN1LWRlc3Uta2EtY2hhcHRlci02LTIv",
-      "date": "5 bulan yang lalu"
+      "date": "6 bulan yang lalu"
     },
     {
       "chapter": "6.1",
@@ -150,5 +156,5 @@
       "date": "6 bulan yang lalu"
     }
   ],
-  "total_chapters": 21
+  "total_chapters": 22
 }

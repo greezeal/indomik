@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-11-20T16:08:31.717479",
+  "scraped_at": "2026-12-11T01:32:25.686220",
   "alternative_titles": "Black yet Pure White, 까맣지만 새하얀",
   "status": "Berjalan",
   "author": "Choi Jun-Young",
@@ -19,28 +19,46 @@
   "synopsis": "Manhwa                    Black but Pure White yang dibuat oleh komikus bernama\n                    Choi Jun-Young ini bercerita tentang\n                    Kim Min-hee, seorang siswi kelas tiga SMP, terus-menerus merasa tertarik pada teman sebangkunya, Sae-ha-yan (yang namanya secara harfiah berarti 'putih murni'), yang kulitnya menjadi sangat cokelat selama liburan. Akankah sisa semester kedua musim panas yang terik ini benar-benar seperti hari-hari biasa lainnya?",
   "chapters": [
     {
+      "chapter": "17",
+      "title": "Komik Black but Pure White Chapter 17",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xNy8=",
+      "date": "1 jam yang lalu"
+    },
+    {
+      "chapter": "16",
+      "title": "Komik Black but Pure White Chapter 16",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xNi8=",
+      "date": "1 minggu yang lalu"
+    },
+    {
+      "chapter": "15",
+      "title": "Komik Black but Pure White Chapter 15",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xNS8=",
+      "date": "2 minggu yang lalu"
+    },
+    {
       "chapter": "14",
       "title": "Komik Black but Pure White Chapter 14",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xNC8=",
-      "date": "44 menit yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "13",
       "title": "Komik Black but Pure White Chapter 13",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xMy8=",
-      "date": "1 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "12",
       "title": "Komik Black but Pure White Chapter 12",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xMi8=",
-      "date": "2 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "11",
       "title": "Komik Black but Pure White Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci0xMS8=",
-      "date": "3 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "10",
@@ -58,13 +76,13 @@
       "chapter": "8",
       "title": "Komik Black but Pure White Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci04Lw==",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik Black but Pure White Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvYmxhY2stYnV0LXB1cmUtd2hpdGUtY2hhcHRlci03Lw==",
-      "date": "2 bulan yang lalu"
+      "date": "3 bulan yang lalu"
     },
     {
       "chapter": "6",
@@ -103,5 +121,5 @@
       "date": "3 bulan yang lalu"
     }
   ],
-  "total_chapters": 14
+  "total_chapters": 17
 }
