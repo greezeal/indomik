@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 8.39,
-  "scraped_at": "2026-12-10T08:01:21.777584",
+  "scraped_at": "2026-12-12T08:49:17.837609",
   "alternative_titles": "Bap Meokgo Gara, 밥먹고가라, Eat Before You Go, Eat and Go, ครัวผู้กล้าท้าให้ชิม, 吃顿饭再走吧, 吃飽再走吧!, 異世界帰りの俺、気まぐれ食堂はじめました。, The Demon Slayer’s Restaurant",
   "status": "Berjalan",
   "author": "Ko Doo Yeol (고두열), Kim Haema (김해마)",
@@ -25,16 +25,22 @@
   "synopsis": "Manhwa                    The Demon Slayer’s Restaurant yang dibuat oleh komikus bernama\n                    Ko Doo Yeol (고두열), Kim Haema (김해마) ini bercerita tentang\n                    Setelah 30 tahun di dunia lain dan mengalahkan Raja Iblis, Cheolho Kang akhirnya kembali ke Bumi - hanya untuk menemukannya diserbu dengan monster dan pemburu. Lelah pertempuran tak berujung, ia membuka restoran kecil dan ingin hidup dalam damai. Dengan piring untuk membuat dan bayi naga untuk meningkatkan, kisah meriah di mana setiap pengunjung membawa cerita diatur untuk memulai.",
   "chapters": [
     {
+      "chapter": "86",
+      "title": "Komik The Demon Slayer’s Restaurant Chapter 86",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTg2Lw==",
+      "date": "14 jam yang lalu"
+    },
+    {
       "chapter": "85",
       "title": "Komik The Demon Slayer’s Restaurant Chapter 85",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTg1Lw==",
-      "date": "15 jam yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "84",
       "title": "Komik The Demon Slayer’s Restaurant Chapter 84",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTg0Lw==",
-      "date": "6 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "83",
@@ -46,7 +52,7 @@
       "chapter": "82",
       "title": "Komik The Demon Slayer’s Restaurant Chapter 82",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTgyLw==",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "81",
@@ -58,7 +64,7 @@
       "chapter": "80",
       "title": "Komik The Demon Slayer’s Restaurant Chapter 80",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTgwLw==",
-      "date": "4 minggu yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "79",
@@ -340,7 +346,7 @@
       "chapter": "34",
       "title": "Komik The Demon Slayer’s Restaurant Chapter 34",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFudC1jaGFwdGVyLTM0Lw==",
-      "date": "12 bulan yang lalu"
+      "date": "1 tahun yang lalu"
     },
     {
       "chapter": "33",
@@ -490,7 +496,7 @@
       "chapter": "9",
       "title": "Komik The Demon Slayer’s Restauran Chapter 9",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLWRlbW9uLXNsYXllcnMtcmVzdGF1cmFuLWNoYXB0ZXItOS8=",
-      "date": "1 tahun yang lalu"
+      "date": "2 tahun yang lalu"
     },
     {
       "chapter": "8",
@@ -541,5 +547,5 @@
       "date": "2 tahun yang lalu"
     }
   ],
-  "total_chapters": 86
+  "total_chapters": 87
 }

@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 7.0,
-  "scraped_at": "2026-12-11T01:31:00.718473",
+  "scraped_at": "2026-12-12T08:49:23.178767",
   "alternative_titles": "We Are Not a Couple!, 우리 커플 아님!",
   "status": "Berjalan",
   "author": "Bom So-Hee",
@@ -20,22 +20,28 @@
   "synopsis": "Manhwa                    We’re Not a Couple! yang dibuat oleh komikus bernama\n                    Bom So-Hee ini bercerita tentang\n                    Sepasang kekasih yang sama-sama bersekolah di SMA seni sempat berpacaran lalu sama-sama terjun ke dunia akting; namun, sang mantan, Sun-ho, kini menjadi bintang papan atas yang terkenal, sementara Na-eun hanyalah aktris yang belum dikenal... Apakah ini adil? Alih-alih meraih kesuksesan lebih besar dari mantannya, ia justru harus menghadapi kenyataan pahit dan berniat mundur dari dunia hiburan, sampai akhirnya ia menerima tawaran naskah untuk proyek besar. Namun, ternyata lawan main pria dalam komedi romantis itu adalah mantan kekasihnya sendiri? Bagaimana mungkin ia harus melakoni adegan ciuman dengan pria itu!",
   "chapters": [
     {
+      "chapter": "24",
+      "title": "Komik We’re Not a Couple! Chapter 24",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2VyZS1ub3QtYS1jb3VwbGUtY2hhcHRlci0yNC8=",
+      "date": "14 jam yang lalu"
+    },
+    {
       "chapter": "23",
       "title": "Komik We’re Not a Couple! Chapter 23",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2VyZS1ub3QtYS1jb3VwbGUtY2hhcHRlci0yMy8=",
-      "date": "56 menit yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "22",
       "title": "Komik We’re Not a Couple! Chapter 22",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2VyZS1ub3QtYS1jb3VwbGUtY2hhcHRlci0yMi8=",
-      "date": "2 minggu yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "21",
       "title": "Komik We’re Not a Couple! Chapter 21",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2VyZS1ub3QtYS1jb3VwbGUtY2hhcHRlci0yMS8=",
-      "date": "3 minggu yang lalu"
+      "date": "4 minggu yang lalu"
     },
     {
       "chapter": "20",
@@ -59,7 +65,7 @@
       "chapter": "17",
       "title": "Komik We’re Not a Couple! Chapter 17",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvd2VyZS1ub3QtYS1jb3VwbGUtY2hhcHRlci0xNy8=",
-      "date": "1 bulan yang lalu"
+      "date": "2 bulan yang lalu"
     },
     {
       "chapter": "16",
@@ -158,5 +164,5 @@
       "date": "4 bulan yang lalu"
     }
   ],
-  "total_chapters": 23
+  "total_chapters": 24
 }

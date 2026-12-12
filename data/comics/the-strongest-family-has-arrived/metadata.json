@@ -6,7 +6,7 @@
   "type": "Manhwa",
   "is_colored": true,
   "rating": 6.44,
-  "scraped_at": "2026-12-09T04:55:08.446572",
+  "scraped_at": "2026-12-12T08:49:28.160587",
   "alternative_titles": "The Strongest Family Is Here!, The Ultimate Family Is Here!, 최강 패밀리가 왔다!",
   "status": "Berjalan",
   "author": "Eunsan, GO Eunchae",
@@ -20,59 +20,71 @@
   "synopsis": "Manhwa                    The Strongest Family Has Arrived! yang dibuat oleh komikus bernama\n                    Eunsan, GO Eunchae ini bercerita tentang",
   "chapters": [
     {
+      "chapter": "13",
+      "title": "Komik The Strongest Family Has Arrived! Chapter 13",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0xMy8=",
+      "date": "14 jam yang lalu"
+    },
+    {
+      "chapter": "12",
+      "title": "Komik The Strongest Family Has Arrived! Chapter 12",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0xMi8=",
+      "date": "14 jam yang lalu"
+    },
+    {
       "chapter": "11",
       "title": "Komik The Strongest Family Has Arrived! Chapter 11",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0xMS8=",
-      "date": "21 detik yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "10",
       "title": "Komik The Strongest Family Has Arrived! Chapter 10",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0xMC8=",
-      "date": "53 detik yang lalu"
+      "date": "3 hari yang lalu"
     },
     {
       "chapter": "8",
       "title": "Komik The Strongest Family Has Arrived! Chapter 8",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci04Lw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "7",
       "title": "Komik The Strongest Family Has Arrived! Chapter 7",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci03Lw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "5",
       "title": "Komik The Strongest Family Has Arrived! Chapter 5",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci01Lw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "4",
       "title": "Komik The Strongest Family Has Arrived! Chapter 4",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci00Lw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "3",
       "title": "Komik The Strongest Family Has Arrived! Chapter 3",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0zLw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "2",
       "title": "Komik The Strongest Family Has Arrived! Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0yLw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik The Strongest Family Has Arrived! Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdGhlLXN0cm9uZ2VzdC1mYW1pbHktaGFzLWFycml2ZWQtY2hhcHRlci0xLw==",
-      "date": "5 hari yang lalu"
+      "date": "1 minggu yang lalu"
     }
   ],
-  "total_chapters": 9
+  "total_chapters": 11
 }
