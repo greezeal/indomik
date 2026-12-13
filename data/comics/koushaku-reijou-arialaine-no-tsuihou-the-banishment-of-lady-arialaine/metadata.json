@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 7.17,
-  "scraped_at": "2026-12-12T08:47:27.711093",
+  "scraped_at": "2026-12-13T00:41:33.498629",
   "alternative_titles": "侯爵令嬢アリアレインの追放, Koushaku Reijou Arialein no Tsuihou, Koshaku Reijō Arialein no Tsuihō, Koshaku Reijō Arialaine no Tsuihō, The Banishment of Lady Arialaine, The Banishment of Lady Arialaine, the Duke's Daughter, The Exile of Marquess' Daughter Arialaine, Изгнание маркизы Ариалейн, Koushaku Reijou Arialaine no Tsuihou",
   "status": "Berjalan",
   "author": "Shiro Ruri",
@@ -22,17 +22,41 @@
   "synopsis": "Manga                    Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine yang dibuat oleh komikus bernama\n                    Shiro Ruri ini bercerita tentang\n                    \"Menyesal telah meremehkan saya\".\n\nArialein, tunangan Putra Mahkota, mengabdikan dirinya setiap hari untuk tugas administrasi untuk kemakmuran kerajaannya. Namun, dia tiba-tiba menjadi sasaran pertunangan yang gagal dan diasingkan dari negara dengan tuduhan tak berdasar. Mengingat tiga hari penangguhan hukuman sebelum pembuangan, dia menghilang tanpa jejak...\n\nDi tengah konflik rencana konflik dan ambisi, drama balas dendam yang belum pernah terjadi sebelumnya menimbulkan tirai!",
   "chapters": [
     {
+      "chapter": "5",
+      "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItNS8=",
+      "date": "30 menit yang lalu"
+    },
+    {
+      "chapter": "4",
+      "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 4",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItNC8=",
+      "date": "3 jam yang lalu"
+    },
+    {
+      "chapter": "3.5",
+      "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 3.5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItMy01Lw==",
+      "date": "5 jam yang lalu"
+    },
+    {
+      "chapter": "3",
+      "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 3",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItMy8=",
+      "date": "11 jam yang lalu"
+    },
+    {
       "chapter": "2",
       "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItMi8=",
-      "date": "13 jam yang lalu"
+      "date": "23 jam yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik Koushaku Reijou Arialaine no Tsuihou the Banishment of Lady Arialaine Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gva291c2hha3UtcmVpam91LWFyaWFsYWluZS1uby10c3VpaG91LXRoZS1iYW5pc2htZW50LW9mLWxhZHktYXJpYWxhaW5lLWNoYXB0ZXItMS8=",
-      "date": "13 jam yang lalu"
+      "date": "23 jam yang lalu"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 6
 }

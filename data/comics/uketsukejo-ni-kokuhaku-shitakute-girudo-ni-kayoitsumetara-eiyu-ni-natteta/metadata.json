@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.3,
-  "scraped_at": "2026-11-19T00:55:32.807769",
+  "scraped_at": "2026-12-13T00:42:26.858112",
   "alternative_titles": "Uketsukejou ni Kokuhaku Shitakute Guild ni Kayoitsumetara Eiyuu ni Natteta, 受付嬢に告白したくてギルドに通いつめたら英雄になってた, I Wanted to Confess to the Receptionist, but When I Went to the Guild, I Became a Hero, Vì muốn tỏ tình với cô lễ tân nên tôi thường xuyên lui tới Guild rồi dần trở thành dũng giả, I Wanted to Confess to the Receptionist, and When I Went to the Guild, I Became a Hero, Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta",
   "status": "Berjalan",
   "author": "Nekomata Nuko",
@@ -24,16 +24,22 @@
   "synopsis": "Manga                    Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta yang dibuat oleh komikus bernama\n                    Nekomata Nuko ini bercerita tentang\n                    Saya Menjadi Pahlawan Terkuat dengan Sering Mengunjungi Guild Hanya untuk Melihat Resepsionis!\n\nJade, yang ingin menjadi petualang terkuat, tiba di guild dan jatuh cinta pada pandangan pertama dengan resepsionis! Bertekad untuk berbicara dengannya, ia menyadari bahwa satu-satunya cara untuk melakukannya adalah dengan menyelesaikan quest sebanyak mungkin. Maka dimulailah perjalanan Jade, yang didorong oleh cinta, untuk menjadi pahlawan utama melalui pencarian dan petualangan tanpa henti.",
   "chapters": [
     {
+      "chapter": "21",
+      "title": "Komik Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta Chapter 21",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdWtldHN1a2Vqby1uaS1rb2t1aGFrdS1zaGl0YWt1dGUtZ2lydWRvLW5pLWtheW9pdHN1bWV0YXJhLWVpeXUtbmktbmF0dGV0YS1jaGFwdGVyLTIxLw==",
+      "date": "34 menit yang lalu"
+    },
+    {
       "chapter": "20",
       "title": "Komik Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta Chapter 20",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdWtldHN1a2Vqby1uaS1rb2t1aGFrdS1zaGl0YWt1dGUtZ2lydWRvLW5pLWtheW9pdHN1bWV0YXJhLWVpeXUtbmktbmF0dGV0YS1jaGFwdGVyLTIwLw==",
-      "date": "3 jam yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "19",
       "title": "Komik Uketsukejo ni Kokuhaku Shitakute Girudo ni Kayoitsumetara Eiyu ni Natteta Chapter 19",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvdWtldHN1a2Vqby1uaS1rb2t1aGFrdS1zaGl0YWt1dGUtZ2lydWRvLW5pLWtheW9pdHN1bWV0YXJhLWVpeXUtbmktbmF0dGV0YS1jaGFwdGVyLTE5Lw==",
-      "date": "3 jam yang lalu"
+      "date": "3 minggu yang lalu"
     },
     {
       "chapter": "18",
@@ -144,5 +150,5 @@
       "date": "5 tahun yang lalu"
     }
   ],
-  "total_chapters": 20
+  "total_chapters": 21
 }

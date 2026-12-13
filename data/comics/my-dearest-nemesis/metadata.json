@@ -6,7 +6,7 @@
   "type": "Manhua",
   "is_colored": true,
   "rating": 7.82,
-  "scraped_at": "2026-11-08T15:03:56.495683",
+  "scraped_at": "2026-12-13T00:47:12.093311",
   "alternative_titles": "Qin'ai De Siduitou, Dear Arch-Enemy, My Dear Enemy, Qīn'ài De Sǐduìtóu, Đối Thủ Thân Yêu, 亲爱的死对头",
   "status": "Berjalan",
   "author": "Xian Jun",
@@ -21,17 +21,47 @@
   "synopsis": "Manhua                    My Dearest Nemesis yang dibuat oleh komikus bernama\n                    Xian Jun ini bercerita tentang\n                    Seluruh perusahaan tahu bahwa mereka berlawanan kutub yang berjuang seperti kucing dan anjing. Namun selama pesta akhir tahun, dinding antara mereka hancur setelah mereka mabuk! Dan jadi mereka berdua pergi dari selalu menjadi dekat untuk pergi pada satu sama lain untuk merasakan hal-hal yang sangat aneh berikut kecelakaan disengaja...",
   "chapters": [
     {
+      "chapter": "7",
+      "title": "Komik My Dearest Nemesis Chapter 7",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItNy8=",
+      "date": "2 jam yang lalu"
+    },
+    {
+      "chapter": "6",
+      "title": "Komik My Dearest Nemesis Chapter 6",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItNi8=",
+      "date": "2 hari yang lalu"
+    },
+    {
+      "chapter": "5",
+      "title": "Komik My Dearest Nemesis Chapter 5",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItNS8=",
+      "date": "1 minggu yang lalu"
+    },
+    {
+      "chapter": "4",
+      "title": "Komik My Dearest Nemesis Chapter 4",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItNC8=",
+      "date": "4 minggu yang lalu"
+    },
+    {
+      "chapter": "3",
+      "title": "Komik My Dearest Nemesis Chapter 3",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItMy8=",
+      "date": "1 bulan yang lalu"
+    },
+    {
       "chapter": "2",
       "title": "Komik My Dearest Nemesis Chapter 2",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItMi8=",
-      "date": "1 jam yang lalu"
+      "date": "1 bulan yang lalu"
     },
     {
       "chapter": "1",
       "title": "Komik My Dearest Nemesis Chapter 1",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvbXktZGVhcmVzdC1uZW1lc2lzLWNoYXB0ZXItMS8=",
-      "date": "21 jam yang lalu"
+      "date": "1 bulan yang lalu"
     }
   ],
-  "total_chapters": 2
+  "total_chapters": 7
 }

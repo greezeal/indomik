@@ -6,7 +6,7 @@
   "type": "Manga",
   "is_colored": false,
   "rating": 8.39,
-  "scraped_at": "2026-12-12T08:48:48.099022",
+  "scraped_at": "2026-12-13T00:44:30.157492",
   "alternative_titles": "はたらく魔王さま！, The Devil is a Part-Timer!, 알바하는 마왕님!, 打工吧！魔王大人, 打工吧魔王大人, Raja Iblis Magang!, Сатана на подработке!, Ma Vương Đi Làm, Demon Lord at Work!, Hataraku Maousama!, Hataraku Maō-sama!, Hataraku Maou-sama!",
   "status": "Berjalan",
   "author": "Wagahara Satoshi",
@@ -28,22 +28,46 @@
   "synopsis": "Manga                    Hataraku Maou-sama! yang dibuat oleh komikus bernama\n                    Wagahara Satoshi ini bercerita tentang\n                    Setelah terkesima oleh pahlawan Emilia, Raja Iblis dan nya umum mengalahkan mundur terburu-buru ke alam semesta paralel... hanya untuk mendarat plop di tengah-tengah ramai, modern Tokyo! Lacking sihir yang diperlukan untuk kembali ke rumah, dua dipaksa untuk mengasumsikan identitas manusia dan hidup rata-rata manusia kehidupan sampai mereka dapat menemukan solusi yang lebih baik. Dan untuk memenuhi kebutuhan, Setan menemukan pekerjaan di dekat restoran cepat saji! Dengan pikirannya yang jahat bekerja dengan cara sampai rantai makanan manajemen, apa yang akan menjadi haus untuk penaklukan?",
   "chapters": [
     {
+      "chapter": "132",
+      "title": "Komik Hataraku Maou-sama! Chapter 132",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTMyLw==",
+      "date": "38 menit yang lalu"
+    },
+    {
+      "chapter": "131",
+      "title": "Komik Hataraku Maou-sama! Chapter 131",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTMxLw==",
+      "date": "2 jam yang lalu"
+    },
+    {
+      "chapter": "130",
+      "title": "Komik Hataraku Maou-sama! Chapter 130",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTMwLw==",
+      "date": "2 jam yang lalu"
+    },
+    {
+      "chapter": "129",
+      "title": "Komik Hataraku Maou-sama! Chapter 129",
+      "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTI5Lw==",
+      "date": "6 jam yang lalu"
+    },
+    {
       "chapter": "128",
       "title": "Komik Hataraku Maou-sama! Chapter 128",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTI4Lw==",
-      "date": "14 jam yang lalu"
+      "date": "23 jam yang lalu"
     },
     {
       "chapter": "127",
       "title": "Komik Hataraku Maou-sama! Chapter 127",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTI3Lw==",
-      "date": "16 jam yang lalu"
+      "date": "1 hari yang lalu"
     },
     {
       "chapter": "126",
       "title": "Komik Hataraku Maou-sama! Chapter 126",
       "url": "b64:aHR0cHM6Ly9rb21pa2luZG8uY2gvaGF0YXJha3UtbWFvdS1zYW1hLWNoYXB0ZXItMTI2Lw==",
-      "date": "1 hari yang lalu"
+      "date": "2 hari yang lalu"
     },
     {
       "chapter": "125",
@@ -670,5 +694,5 @@
       "date": "6 tahun yang lalu"
     }
   ],
-  "total_chapters": 107
+  "total_chapters": 111
 }
